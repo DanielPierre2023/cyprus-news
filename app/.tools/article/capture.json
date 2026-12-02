@@ -1,0 +1,4634 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "banner": 2,
+      "contentinfo": 1,
+      "main": 1,
+      "navigation": 4
+    },
+    "lang": "de",
+    "unnamed_controls": 3,
+    "unnamed_examples": [
+      "a",
+      "a",
+      "button"
+    ]
+  },
+  "assets": {
+    "images": [
+      {
+        "h": 0,
+        "w": 0
+      },
+      {
+        "h": 435,
+        "w": 773
+      },
+      {
+        "h": 48,
+        "w": 48
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      },
+      {
+        "h": 32,
+        "w": 56
+      }
+    ]
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 11,
+        "value": "#c7e7e2"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff"
+      },
+      {
+        "count": 5,
+        "value": "#ee001c"
+      },
+      {
+        "count": 5,
+        "value": "#adadad"
+      },
+      {
+        "count": 3,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 3,
+        "value": "#e4e2e3"
+      },
+      {
+        "count": 2,
+        "value": "#156fbc"
+      },
+      {
+        "count": 1,
+        "value": "#e0e0e0"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 69,
+        "value": "12px"
+      },
+      {
+        "count": 56,
+        "value": "10px"
+      },
+      {
+        "count": 23,
+        "value": "14px"
+      },
+      {
+        "count": 21,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 149,
+        "value": "400"
+      },
+      {
+        "count": 23,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 165,
+        "value": "\"Inter Tight\", \"Open Sans\", Helvetica, sans-serif"
+      },
+      {
+        "count": 8,
+        "value": "Inter, \"Open Sans\", Helvetica, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 5,
+        "value": "356px"
+      },
+      {
+        "count": 5,
+        "value": "219.328px"
+      },
+      {
+        "count": 2,
+        "value": "300px"
+      },
+      {
+        "count": 1,
+        "value": "1425px"
+      }
+    ],
+    "radii": [
+      {
+        "count": 19,
+        "value": "50%"
+      },
+      {
+        "count": 2,
+        "value": "4px"
+      },
+      {
+        "count": 2,
+        "value": "6px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      }
+    ],
+    "shadows": [],
+    "spacing": [
+      {
+        "count": 90,
+        "value": "8px"
+      },
+      {
+        "count": 75,
+        "value": "16px"
+      },
+      {
+        "count": 47,
+        "value": "4px"
+      },
+      {
+        "count": 30,
+        "value": "10px"
+      },
+      {
+        "count": 25,
+        "value": "20px"
+      },
+      {
+        "count": 14,
+        "value": "12px"
+      },
+      {
+        "count": 14,
+        "value": "2px"
+      },
+      {
+        "count": 14,
+        "value": "24px"
+      },
+      {
+        "count": 12,
+        "value": "-1px"
+      },
+      {
+        "count": 5,
+        "value": "32px"
+      },
+      {
+        "count": 5,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "64px"
+      },
+      {
+        "count": 2,
+        "value": "-10px"
+      },
+      {
+        "count": 2,
+        "value": "7px"
+      },
+      {
+        "count": 2,
+        "value": "12.8px"
+      },
+      {
+        "count": 1,
+        "value": "60px"
+      },
+      {
+        "count": 1,
+        "value": "450px"
+      },
+      {
+        "count": 1,
+        "value": "43.2656px"
+      },
+      {
+        "count": 1,
+        "value": "54.8125px"
+      },
+      {
+        "count": 1,
+        "value": "7.10938px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 123,
+        "value": "#333333"
+      },
+      {
+        "count": 24,
+        "value": "#ee001c"
+      },
+      {
+        "count": 16,
+        "value": "#156fbc"
+      },
+      {
+        "count": 7,
+        "value": "#666666"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“"
+    },
+    {
+      "level": 2,
+      "text": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“"
+    },
+    {
+      "level": 2,
+      "text": "„Diese Probleme sind allgegenwärtig“"
+    },
+    {
+      "level": 2,
+      "text": "Verlust der Kampffähigkeit"
+    }
+  ],
+  "lang": "de",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "h": 112,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "header",
+          "w": 1425,
+          "y": 0
+        },
+        {
+          "h": 48,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 1425,
+          "y": 64
+        },
+        {
+          "gap": 20,
+          "h": 2434,
+          "heading": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "main",
+          "w": 800,
+          "y": 125
+        },
+        {
+          "h": 1587,
+          "heading": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 800,
+          "y": 152
+        },
+        {
+          "h": 769,
+          "heading": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 800,
+          "y": 152
+        },
+        {
+          "h": 428,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "footer",
+          "w": 1425,
+          "y": 2623
+        },
+        {
+          "h": 34,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 956,
+          "y": 2974
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1425,
+      "type": {
+        "body": 16,
+        "h1": 12,
+        "h2": 28,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "h": 50,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 390,
+          "y": 0
+        },
+        {
+          "h": 577,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 351,
+          "y": 117
+        },
+        {
+          "gap": 20,
+          "h": 2467,
+          "heading": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "main",
+          "w": 350,
+          "y": 65
+        },
+        {
+          "h": 27,
+          "heading": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 3,
+          "tag": "nav",
+          "w": 350,
+          "y": 65
+        },
+        {
+          "h": 1972,
+          "heading": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "article",
+          "w": 350,
+          "y": 100
+        },
+        {
+          "h": 522,
+          "heading": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "header",
+          "w": 350,
+          "y": 100
+        },
+        {
+          "column": {
+            "max_w": 320,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 320,
+            "x": 20
+          },
+          "h": 350,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "aside",
+          "w": 320,
+          "y": 1372
+        },
+        {
+          "h": 587,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 2,
+          "tag": "footer",
+          "w": 390,
+          "y": 2596
+        },
+        {
+          "h": 171,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 318,
+          "y": 2612
+        },
+        {
+          "h": 138,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "nav",
+          "w": 318,
+          "y": 2799
+        }
+      ],
+      "page_h": 900,
+      "page_w": 390,
+      "type": {
+        "body": 16,
+        "h1": 12,
+        "h2": 20,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://www.focus.de/",
+      "text": ""
+    },
+    {
+      "href": "https://www.focus.de/deals/",
+      "text": ""
+    },
+    {
+      "href": "https://focus-abo.de/",
+      "text": ""
+    },
+    {
+      "href": "https://www.focus.de/kaufberatung/",
+      "text": ""
+    },
+    {
+      "href": "https://www.facebook.com/focus.de",
+      "text": ""
+    },
+    {
+      "href": "https://twitter.com/focusonline",
+      "text": ""
+    },
+    {
+      "href": "https://www.focus.de/",
+      "text": "Startseite"
+    },
+    {
+      "href": "https://www.focus.de/",
+      "text": ""
+    },
+    {
+      "href": "https://www.focus.de/politik/",
+      "text": "Politik"
+    },
+    {
+      "href": "https://www.focus.de/politik/meinung/",
+      "text": "Meinung"
+    },
+    {
+      "href": "https://www.focus.de/politik/deutschland/",
+      "text": "Deutschland"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/",
+      "text": "Ausland"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/",
+      "text": "Ausland"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/nahost/",
+      "text": "Nahost"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/ukraine-krise/",
+      "text": "Ukraine"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/israel/",
+      "text": "Israel"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/iran/",
+      "text": "Iran"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/usa/",
+      "text": "USA"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/russland/",
+      "text": "Russland"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/benjamin-netanjahu/",
+      "text": "Benjamin Netanjahu"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/donald-trump/",
+      "text": "Donald Trump"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/wladimir-putin/",
+      "text": "Wladimir Putin"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/",
+      "text": "Übersicht Ausland"
+    },
+    {
+      "href": "https://www.focus.de/politik/mut-deutschland-talk/",
+      "text": "MUT Deutschland Talk"
+    },
+    {
+      "href": "https://www.focus.de/politik/briefing/",
+      "text": "FOCUS Briefing"
+    },
+    {
+      "href": "https://www.focus.de/politik/",
+      "text": "Übersicht Politik"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/",
+      "text": "Finanzen"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/altersvorsorge/",
+      "text": "Rente"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/finanzvergleiche/",
+      "text": "Finanzvergleiche 2026"
+    },
+    {
+      "href": "https://www.focus.de/rechner/brutto-netto-rechner_9cc83ea7-7aad-4aae-baef-13601ae093a5.html",
+      "text": "Brutto-Netto-Rechner 2026"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/boerse/",
+      "text": "Börse"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/boerse/",
+      "text": "Börse"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/boerse/aktien/",
+      "text": "Aktien"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/boersenbriefe/finanzen100-boersenbriefe-die-wichtigsten-infos-fuer-ihren-boersenerfolg_id_7150217.html",
+      "text": "Börsenbriefe"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/boerse/gold/",
+      "text": "Gold"
+    },
+    {
+      "href": "https://www.finanzen100.de/devisen/waehrungsrechner/",
+      "text": "Währungsrechner von Finanzen100"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/boerse/",
+      "text": "Übersicht Börse"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/news/",
+      "text": "Wirtschaft"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/banken/",
+      "text": "Banken"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/banken/",
+      "text": "Banken"
+    },
+    {
+      "href": "https://girokonto.focus.de/",
+      "text": "Girokonto"
+    },
+    {
+      "href": "https://tagesgeld.focus.de/",
+      "text": "Tagesgeld"
+    },
+    {
+      "href": "https://festgeld.focus.de/",
+      "text": "Festgeld"
+    },
+    {
+      "href": "https://online-broker-vergleich.focus.de/",
+      "text": "Depot"
+    },
+    {
+      "href": "https://etf-sparplan.focus.de/",
+      "text": "ETF Sparplan"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/boerse/automatische-geldanlage-mit-einem-roboadvisor-so-finden-sie-den-besten-digitalen-anlagehelfer-fuer-ihren-vermoegensaufbau_id_9142131.html",
+      "text": "Robo-Advisor"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/banken/",
+      "text": "Übersicht Banken"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/versicherungen/",
+      "text": "Versicherungen"
+    },
+    {
+      "href": "https://www.focus.de/business/",
+      "text": "FOCUS Business"
+    },
+    {
+      "href": "https://unternehmen.focus.de/",
+      "text": "Unternehmensportal"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/boersenbriefe/finanzen100-boersenbriefe-die-wichtigsten-infos-fuer-ihren-boersenerfolg_id_7150217.html",
+      "text": "Börsenbriefe von Finanzen100"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/",
+      "text": "Übersicht Finanzen"
+    },
+    {
+      "href": "https://www.focus.de/perspektiven/",
+      "text": "Perspektiven"
+    },
+    {
+      "href": "https://www.focus.de/perspektiven/constructive-world-award/",
+      "text": "Constructive World Award"
+    },
+    {
+      "href": "https://www.focus.de/politik/mut-deutschland-talk/",
+      "text": "MUT Deutschland Talk"
+    },
+    {
+      "href": "https://www.focus.de/perspektiven/",
+      "text": "Übersicht Perspektiven"
+    },
+    {
+      "href": "https://www.focus.de/earth/",
+      "text": "Earth"
+    },
+    {
+      "href": "https://www.focus.de/earth/news/",
+      "text": "News"
+    },
+    {
+      "href": "https://www.focus.de/earth/experten/",
+      "text": "Experten"
+    },
+    {
+      "href": "https://www.focus.de/earth/energie/",
+      "text": "Energiewende"
+    },
+    {
+      "href": "https://www.focus.de/earth/weltklimakonferenz/",
+      "text": "Weltklimakonferenz"
+    },
+    {
+      "href": "https://www.focus.de/earth/wassersparen/",
+      "text": "Wassersparen"
+    },
+    {
+      "href": "https://www.focus.de/earth/",
+      "text": "Übersicht Earth"
+    },
+    {
+      "href": "https://www.focus.de/wissen/",
+      "text": "Wissen"
+    },
+    {
+      "href": "https://www.focus.de/wissen/mensch/geschichte/",
+      "text": "Geschichte"
+    },
+    {
+      "href": "https://www.focus.de/wissen/natur/",
+      "text": "Natur"
+    },
+    {
+      "href": "https://www.focus.de/wissen/weltraum/",
+      "text": "Weltraum"
+    },
+    {
+      "href": "https://www.focus.de/wissen/technik/",
+      "text": "Technik"
+    },
+    {
+      "href": "https://www.focus.de/wissen/zukunft-gestalten/",
+      "text": "Zukunft gestalten"
+    },
+    {
+      "href": "https://www.focus.de/wissen/",
+      "text": "Übersicht Wissen"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/",
+      "text": "Gesundheit"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/",
+      "text": "Ratgeber"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/",
+      "text": "Ratgeber"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/allergie/",
+      "text": "Allergie"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/depression/",
+      "text": "Depression"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/diabetes/",
+      "text": "Diabetes"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/erkaeltung/",
+      "text": "Erkältung"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/gehirn/",
+      "text": "Gehirn"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/gelenkschmerzen/",
+      "text": "Gelenkschmerzen"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/herz/",
+      "text": "Herz & Kreislauf"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/immunsystem/",
+      "text": "Immunsystem"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/kopfschmerz/",
+      "text": "Kopfschmerzen"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/krebs/",
+      "text": "Krebs"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/psychologie/",
+      "text": "Psychologie"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/verdauung/",
+      "text": "Verdauung"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/zaehne/",
+      "text": "Zähne"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ratgeber/",
+      "text": "Übersicht Ratgeber"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/symptome/",
+      "text": "Krankheitssymptome"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/ernaehrung/",
+      "text": "Ernährung"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/longevity/",
+      "text": "Longevity"
+    },
+    {
+      "href": "https://www.focus.de/gesundheit/",
+      "text": "Übersicht Gesundheit"
+    },
+    {
+      "href": "https://www.focus.de/kultur/",
+      "text": "Unterhaltung"
+    },
+    {
+      "href": "https://www.focus.de/kultur/kino-tv/",
+      "text": "Kino & TV"
+    },
+    {
+      "href": "https://www.focus.de/kultur/stars/",
+      "text": "Stars"
+    },
+    {
+      "href": "https://www.focus.de/kultur/royals/",
+      "text": "Royals"
+    },
+    {
+      "href": "https://www.focus.de/weinwelt/",
+      "text": "Wein"
+    },
+    {
+      "href": "https://games.focus.de/",
+      "text": "Kostenlose Spiele"
+    },
+    {
+      "href": "https://games.focus.de/adventskalender/",
+      "text": "Adventskalender"
+    },
+    {
+      "href": "https://www.focus.de/kultur/",
+      "text": "Übersicht Unterhaltung"
+    },
+    {
+      "href": "https://www.focus.de/panorama/",
+      "text": "Panorama"
+    },
+    {
+      "href": "https://www.focus.de/panorama/welt/",
+      "text": "Aus aller Welt"
+    },
+    {
+      "href": "https://www.focus.de/panorama/lotto/",
+      "text": "Lotto"
+    },
+    {
+      "href": "https://www.focus.de/panorama/",
+      "text": "Übersicht Panorama"
+    },
+    {
+      "href": "https://www.focus.de/sport/",
+      "text": "Sport"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/",
+      "text": "Fußball"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/",
+      "text": "Fußball"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/bundesliga1/",
+      "text": "Bundesliga"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/bundesliga2/",
+      "text": "2. Bundesliga"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/dfbpokal/",
+      "text": "DFB-Pokal"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/premierleague/",
+      "text": "Premier League"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/championsleague/",
+      "text": "Champions League"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/europa-league/",
+      "text": "Europa League"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/int_ligen/",
+      "text": "Internationale Ligen"
+    },
+    {
+      "href": "https://www.focus.de/sport/fussball/",
+      "text": "Übersicht Fußball"
+    },
+    {
+      "href": "https://www.focus.de/sport/formel1/",
+      "text": "Formel 1"
+    },
+    {
+      "href": "https://www.focus.de/sport/tennis/",
+      "text": "Tennis"
+    },
+    {
+      "href": "https://www.focus.de/sport/handball/",
+      "text": "Handball"
+    },
+    {
+      "href": "https://www.focus.de/sport/",
+      "text": "Übersicht Sport"
+    },
+    {
+      "href": "https://www.focus.de/focusplus/",
+      "text": "FOCUS+"
+    },
+    {
+      "href": "https://www.focus.de/reisen/",
+      "text": "Reisen"
+    },
+    {
+      "href": "https://www.focus.de/reisen/urlaubs-check/",
+      "text": "Urlaubs-Check"
+    },
+    {
+      "href": "https://www.focus.de/reisen/reise-inspiration/",
+      "text": "Reise-Inspiration"
+    },
+    {
+      "href": "https://www.focus.de/reisen/flug/",
+      "text": "Fliegen"
+    },
+    {
+      "href": "https://www.focus.de/reisen/camping/",
+      "text": "Camping"
+    },
+    {
+      "href": "https://www.focus.de/reisen/",
+      "text": "Übersicht Reisen"
+    },
+    {
+      "href": "https://www.focus.de/auto/",
+      "text": "Auto"
+    },
+    {
+      "href": "https://www.focus.de/auto/elektroauto/news/",
+      "text": "News"
+    },
+    {
+      "href": "https://www.focus.de/auto/fahrberichte/",
+      "text": "Fahrberichte"
+    },
+    {
+      "href": "https://www.focus.de/auto/elektroauto/",
+      "text": "Elektromobilität"
+    },
+    {
+      "href": "https://www.focus.de/auto/neuheiten/",
+      "text": "Neuheiten"
+    },
+    {
+      "href": "https://www.focus.de/auto/gebrauchtwagen/",
+      "text": "Gebrauchtwagen"
+    },
+    {
+      "href": "https://www.focus.de/auto/ratgeber/",
+      "text": "Ratgeber"
+    },
+    {
+      "href": "https://leasingangebote.focus.de/",
+      "text": "Leasingangebote"
+    },
+    {
+      "href": "https://www.focus.de/auto/",
+      "text": "Übersicht Auto"
+    },
+    {
+      "href": "https://www.focus.de/immobilien/",
+      "text": "Immobilien"
+    },
+    {
+      "href": "https://www.focus.de/immobilien/kaufen/",
+      "text": "Kaufen"
+    },
+    {
+      "href": "https://www.focus.de/immobilien/mieten/",
+      "text": "Mieten"
+    },
+    {
+      "href": "https://www.focus.de/immobilien/bauen/",
+      "text": "Bauen"
+    },
+    {
+      "href": "https://www.focus.de/immobilien/finanzieren/",
+      "text": "Finanzieren"
+    },
+    {
+      "href": "https://www.focus.de/immobilien/",
+      "text": "Übersicht Immobilien"
+    },
+    {
+      "href": "https://www.focus.de/wetter/",
+      "text": "Wetter"
+    },
+    {
+      "href": "https://www.focus.de/familie/",
+      "text": "Familie"
+    },
+    {
+      "href": "https://www.focus.de/digital/",
+      "text": "Digital"
+    },
+    {
+      "href": "https://www.focus.de/experts/",
+      "text": "Experts"
+    },
+    {
+      "href": "https://www.focus.de/newsletters/",
+      "text": "Newsletter"
+    },
+    {
+      "href": "https://www.focus.de/deals/",
+      "text": "Deals"
+    },
+    {
+      "href": "https://gutscheine.focus.de/",
+      "text": "Gutscheine"
+    },
+    {
+      "href": "https://www.focus.de/adv/",
+      "text": "Advertorials"
+    },
+    {
+      "href": "https://www.bestcheck.de/",
+      "text": "Preisvergleich BestCheck"
+    },
+    {
+      "href": "https://nl.focus.de/",
+      "text": "Newsletter"
+    },
+    {
+      "href": "https://weather.com/de-DE/",
+      "text": "Wetter"
+    },
+    {
+      "href": "https://www.focus.de/adv/",
+      "text": "Unternehmen"
+    },
+    {
+      "href": "https://article.focus.de/",
+      "text": "Werbepartner Inhalte"
+    },
+    {
+      "href": "https://www.focus.de/",
+      "text": "Nachrichten"
+    },
+    {
+      "href": "https://www.focus.de/politik/",
+      "text": "Politik"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/",
+      "text": "Ausland"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/ukraine-krise/",
+      "text": "Ukraine-Krise"
+    },
+    {
+      "href": "https://www.focus.de/autoren/paul-nikolas-hinz_68fd3554-53d9-4191-9c33-46227a353c44.html",
+      "text": "Paul Nikolas Hinz"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "text": "Kommentare"
+    },
+    {
+      "href": "https://www.facebook.com/sharer/sharer.php",
+      "text": "Bei Facebook teilen"
+    },
+    {
+      "href": "https://twitter.com/intent/tweet",
+      "text": "Bei Twitter teilen"
+    },
+    {
+      "href": "mailto:",
+      "text": "E-Mail verschicken"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "text": "Print"
+    },
+    {
+      "href": "mailto:redaktion@focus.de",
+      "text": "Feedback"
+    },
+    {
+      "href": "https://google.com/preferences/source",
+      "text": "FOCUS online bei Google bevorzugen"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/video-zeigt-us-angriff-auf-handelsschiff-im-golf-von-oman_aa1eb1d8-c52a-48ec-a5db-ca1837964a33.html",
+      "text": "Video zeigt US-Angriff auf Handelsschiff im Golf von Oman Samstag, 28.11.2026 | 11:39"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/kiew-holt-den-deutschen-schuetzenpanzer-kf-41-lynx-von-rheinmetall-in-die-armee-die-ukraine-nimmt-das-fahrzeug-offiziell-in-dienst_a384671c-22ed-4793-a93f-8d5670c80d5c.html",
+      "text": "Ukrainische Armee erhält deutsche Lynx-Schützenpanzer Samstag, 28.11.2026 | 09:04"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/finnland-ruestet-den-hohen-norden-auf-und-kauft-160-schwedische-kampffahrzeuge-fuer-2-8-milliarden-euro-die-streitkraefte-sollen-staerker-werden_c216f3f6-d795-4781-8dcb-ae5f0d4529fd.html",
+      "text": "Fünf Nato-Staaten bestellen mehr als 430 schwedische CV90 Samstag, 28.11.2026 | 09:03"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/deutschland-erhaelt-zugriff-auf-delta-kiews-gefechtssystem-von-der-front-die-bundeswehr-soll-die-ukrainische-software-im-ernstfall-nutzen_32878ad9-5f60-4393-bf10-4640506cb90c.html",
+      "text": "Deutschland erhält Zugang zu ukrainischem Gefechtssystem Samstag, 28.11.2026 | 09:02"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/ein-ex-general-will-240-verstaubende-flugzeuge-an-die-ukraine-abgeben-die-maschinen-stehen-ungenutzt-herum-statt-kiew-im-krieg-zu-helfen_383af187-ae64-4be6-8ea3-6af19b2498dc.html",
+      "text": "Ex-US-General fordert ausgemusterte F-15 für die Ukraine Samstag, 28.11.2026 | 09:01"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/russlands-lada-u-boote-kommen-nach-fast-30-jahren-entwicklung-nicht-aus-der-pannenzone-die-marine-kaempft-weiter-mit-technischen-maengeln_46ea1027-5415-4c23-a82b-3f21a589654a.html",
+      "text": "Lada-Klasse: Russlands leise U-Boote bleiben problematisch Samstag, 28.11.2026 | 09:01"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/",
+      "text": "Mehr zu Ausland"
+    },
+    {
+      "href": "https://games.focus.de/adventskalender/",
+      "text": "Adventskalender 2026 24 Türchen und Gewinne im Wert von 33.000 Euro"
+    },
+    {
+      "href": "https://games.focus.de/spelling-hex/",
+      "text": "Spelling Hex Spelling Hex testet täglich das Sprachgefühl"
+    },
+    {
+      "href": "https://games.focus.de/hellowords/",
+      "text": "HelloWords Das tägliches Wortspiel: jeden Tag ein neues Rätsel"
+    },
+    {
+      "href": "https://games.focus.de/solitaer/",
+      "text": "Solitär Jetzt Solitär kostenlos online spielen"
+    },
+    {
+      "href": "https://games.focus.de/wortblitz/",
+      "text": "Wortblitz Schnell denken und Wörter finden"
+    },
+    {
+      "href": "https://games.focus.de/kreuzwortraetsel/",
+      "text": "Kreuzworträtsel Täglich ein neues Kreuzworträtsel kostenlos online"
+    },
+    {
+      "href": "https://games.focus.de/mahjong/",
+      "text": "Mahjong Der Klassiker zum Abschalten: Kostenlos online spielen"
+    },
+    {
+      "href": "https://games.focus.de/sudoku/",
+      "text": "Sudoku Jetzt Sodoku online kostenlos spielen"
+    },
+    {
+      "href": "https://tarife.focus.de/stromtarif-vergleich/",
+      "text": "Stromvergleich Stromtarife vergleichen und sparen"
+    },
+    {
+      "href": "https://tarife.focus.de/oekostrom-vergleich/",
+      "text": "Ökostrom Der Umwelt zuliebe - Unser Ökostromvergleich"
+    },
+    {
+      "href": "https://tarife.focus.de/gastarif-vergleich/",
+      "text": "Gasvergleich Günstige Gas- und Ökogastarife vergleichen"
+    },
+    {
+      "href": "https://tarife.focus.de/",
+      "text": "Alle Tarifvergleiche"
+    },
+    {
+      "href": "https://girokonto.focus.de/",
+      "text": "Girokonto-Vergleich Konten mit den besten Leistungen und Konditionen"
+    },
+    {
+      "href": "https://girokonto.focus.de/direktbank-vergleich",
+      "text": "Direktbank-Vergleich Die besten Onlinebanken und ihre Leistungen"
+    },
+    {
+      "href": "https://festgeld.focus.de/",
+      "text": "Festgeld-Vergleich Zinskonten mit den besten Konditionen"
+    },
+    {
+      "href": "https://tagesgeld.focus.de/",
+      "text": "Tagesgeld-Vergleich Beste Zinsen auf Tagesgeldkonten"
+    },
+    {
+      "href": "https://online-broker-vergleich.focus.de/",
+      "text": "Depot-Vergleich Online-Broker mit den besten Leistungen"
+    },
+    {
+      "href": "https://etf-sparplan.focus.de/",
+      "text": "ETF-Sparplan-Vergleich Banken mit idealen Leistungen für ETF-Sparpläne"
+    },
+    {
+      "href": "https://kreditkarte.focus.de/vergleich",
+      "text": "Kreditkarten-Vergleich Kostenlose Kreditkarten, für Reisen oder mit Versicherungen"
+    },
+    {
+      "href": "https://www.focus.de/rechner/brutto-netto-rechner_9cc83ea7-7aad-4aae-baef-13601ae093a5.html",
+      "text": "Brutto-Netto-Rechner Berechnen Sie Ihr Netto-Gehalt"
+    },
+    {
+      "href": "https://www.solaranlagen-portal.com/photovoltaik",
+      "text": "Photovoltaik Angebote für Solaranlagen"
+    },
+    {
+      "href": "https://www.solaranlagen-portal.com/photovoltaik",
+      "text": "Solarrechner Photovoltaik-Rechner"
+    },
+    {
+      "href": "https://www.solaranlagen-portal.com/photovoltaik/angebotsvergleich",
+      "text": "Angebotscheck Angebotsvergleich für Solaranlagen"
+    },
+    {
+      "href": "https://www.solaranlagen-portal.com/",
+      "text": "Mehr zu Solaranlagen"
+    },
+    {
+      "href": "https://login.burda-forward.de/",
+      "text": "Mein Konto"
+    },
+    {
+      "href": "https://www.facebook.com/focus.de",
+      "text": "FOCUS online Facebook"
+    },
+    {
+      "href": "https://x.com/focusonline",
+      "text": "FOCUS online X"
+    },
+    {
+      "href": "https://www.instagram.com/focus_online",
+      "text": "FOCUS online Instagram"
+    },
+    {
+      "href": "https://www.youtube.com/@focusonline",
+      "text": "FOCUS online Youtube"
+    },
+    {
+      "href": "https://www.whatsapp.com/channel/0029Va5KfQULtOjLuLWhOy3x",
+      "text": "FOCUS online Whatsapp"
+    },
+    {
+      "href": "https://www.tiktok.com/@focus_online",
+      "text": "FOCUS online Tiktok"
+    },
+    {
+      "href": "https://www.amazon.de/FOCUS-Online-Nachrichten-schnelle-News/dp/B00AQJYAJC/ref=sr_1_1",
+      "text": "Kindle-App"
+    },
+    {
+      "href": "https://www.focus.de/digital/internet/benachrichtigungen-so-verpassen-sie-auf-pc-oder-mac-keine-eilmeldung-mehr_id_4559021.html",
+      "text": "Desktop Notifications"
+    },
+    {
+      "href": "https://www.focus.de/rechner/brutto-netto-rechner_9cc83ea7-7aad-4aae-baef-13601ae093a5.html",
+      "text": "Brutto-Netto-Rechner"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/karriere/gehaltsvergleich-2025-so-gut-verdienen-sie-im-vergleich-zu-anderen-in-deutschland_cf887f1e-bfec-4980-b175-efef654db57f.html",
+      "text": "Gehaltsvergleich"
+    },
+    {
+      "href": "https://www.focus.de/rechner/spritkostenrechner-spritkosten-berechnen_c7e9637b-b94f-477b-be6b-f6d61e5ce73f.html",
+      "text": "Spritkostenrechner"
+    },
+    {
+      "href": "https://www.focus.de/rechner/zinsrechner-zinsen-online-berechnen_4e747af8-b1b7-49de-95ee-09b4a1ea03b3.html",
+      "text": "Zinsrechner"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/altersvorsorge/altersvorsorge-rentenrechner-so-viel-geld-bekommen-sie-im-alter_2cbbcd84-4f61-4701-97ac-7b179350cd6b.html",
+      "text": "Rentenrechner"
+    },
+    {
+      "href": "https://krankenkassen.focus.de/",
+      "text": "Krankenkassen-Vergleich"
+    },
+    {
+      "href": "https://kreditkarte.focus.de/vergleich",
+      "text": "Kreditkarten-Vergleich"
+    },
+    {
+      "href": "https://girokonto.focus.de/",
+      "text": "Girokonto-Vergleich"
+    },
+    {
+      "href": "https://tagesgeld.focus.de/",
+      "text": "Tagesgeld-Vergleich"
+    },
+    {
+      "href": "https://festgeld.focus.de/",
+      "text": "Festgeld-Vergleich"
+    },
+    {
+      "href": "https://tarife.focus.de/",
+      "text": "Tarif -Vergleiche"
+    },
+    {
+      "href": "https://etf-sparplan.focus.de/",
+      "text": "ETF-Sparplan-Vergleich"
+    },
+    {
+      "href": "https://online-broker-vergleich.focus.de/",
+      "text": "Depot-Vergleich"
+    },
+    {
+      "href": "https://www.focus.de/panorama/lotto/",
+      "text": "Lotto"
+    },
+    {
+      "href": "https://games.focus.de/sudoku/",
+      "text": "Sudoku"
+    },
+    {
+      "href": "https://games.focus.de/kreuzwortraetsel/",
+      "text": "Kreuzworträtsel"
+    },
+    {
+      "href": "https://games.focus.de/solitaer/",
+      "text": "Solitär"
+    },
+    {
+      "href": "https://games.focus.de/",
+      "text": "Gratis Onlinespiele"
+    },
+    {
+      "href": "https://app.adjust.com/1uwuducz",
+      "text": ""
+    },
+    {
+      "href": "https://app.adjust.com/1u43q4rd",
+      "text": ""
+    },
+    {
+      "href": "https://focus-abo.de/focus-zwischenseite-auswahl/",
+      "text": "Focus-Heft-Abo"
+    },
+    {
+      "href": "https://nl.focus.de/",
+      "text": "Newsletter"
+    },
+    {
+      "href": "https://www.focus.de/intern/archiv/kontakt-so-erreichen-sie-uns_aid_751155.html",
+      "text": "Kontakt"
+    },
+    {
+      "href": "https://www.focus.de/static/datenschutzhinweis_6b402455-ac80-4481-a2e0-259370ca1830.html",
+      "text": "Datenschutzhinweis"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "text": "Datenschutzeinstellungen"
+    },
+    {
+      "href": "https://www.focus.de/intern/agb-der-focus-online-group-gmbh-agb-focus-online-group-gmbh_id_10064693.html",
+      "text": "AGB"
+    },
+    {
+      "href": "https://www.focus.de/intern/impressum/",
+      "text": "Impressum"
+    },
+    {
+      "href": "https://www.focus.de/static/transparenzberichte_9aa3f4c0-845e-48a2-ac35-42743026fa9a.html",
+      "text": "Transparenzberichte"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "text": "Utiq verwalten"
+    },
+    {
+      "href": "https://www.burda-forward.de/advertising/werbemoeglichkeiten",
+      "text": "Inserieren"
+    },
+    {
+      "href": "https://focus.de/intern/agb-der-focus-online-group-gmbh-agb-focus-online-group-gmbh_id_10064693.html",
+      "text": "AGB"
+    },
+    {
+      "href": "https://focus.de/intern/impressum/impressum-focus-online_aid_145454.html",
+      "text": "Impressum"
+    },
+    {
+      "href": "https://focus.de/intern/archiv/kontakt-so-erreichen-sie-uns_aid_751155.html",
+      "text": "Hilfe/Kontakt"
+    },
+    {
+      "href": "https://www.focus.de/static/datenschutzhinweis_6b402455-ac80-4481-a2e0-259370ca1830.html",
+      "text": "Datenschutzhinweis"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "text": "Datenschutzeinstellungen"
+    },
+    {
+      "href": "https://www.focus.de/static/transparenzberichte_9aa3f4c0-845e-48a2-ac35-42743026fa9a.html",
+      "text": "Transparenzberichte"
+    },
+    {
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "text": "Utiq verwalten"
+    },
+    {
+      "href": "https://www.focus.de/rechner/brutto-netto-rechner_9cc83ea7-7aad-4aae-baef-13601ae093a5.html",
+      "text": "Brutto-Netto-Rechner"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/karriere/gehaltsvergleich-2025-so-gut-verdienen-sie-im-vergleich-zu-anderen-in-deutschland_cf887f1e-bfec-4980-b175-efef654db57f.html",
+      "text": "Gehaltsvergleich"
+    },
+    {
+      "href": "https://www.focus.de/rechner/spritkostenrechner-spritkosten-berechnen_c7e9637b-b94f-477b-be6b-f6d61e5ce73f.html",
+      "text": "Spritkostenrechner"
+    },
+    {
+      "href": "https://www.focus.de/rechner/zinsrechner-zinsen-online-berechnen_4e747af8-b1b7-49de-95ee-09b4a1ea03b3.html",
+      "text": "Zinsrechner"
+    },
+    {
+      "href": "https://www.focus.de/finanzen/altersvorsorge/altersvorsorge-rentenrechner-so-viel-geld-bekommen-sie-im-alter_2cbbcd84-4f61-4701-97ac-7b179350cd6b.html",
+      "text": "Rentenrechner"
+    },
+    {
+      "href": "https://www.facebook.com/focus.de",
+      "text": ""
+    },
+    {
+      "href": "https://x.com/focusonline",
+      "text": ""
+    },
+    {
+      "href": "https://www.instagram.com/focus_online",
+      "text": ""
+    },
+    {
+      "href": "https://www.youtube.com/@focusonline",
+      "text": ""
+    },
+    {
+      "href": "https://www.whatsapp.com/channel/0029Va5KfQULtOjLuLWhOy3x",
+      "text": ""
+    },
+    {
+      "href": "https://www.tiktok.com/@focus_online",
+      "text": ""
+    },
+    {
+      "href": "https://www.cinema.de/",
+      "text": "CINEMA"
+    },
+    {
+      "href": "https://www.fitforfun.de/",
+      "text": "FIT FOR FUN"
+    },
+    {
+      "href": "https://www.bunte.de/",
+      "text": "BUNTE"
+    },
+    {
+      "href": "https://www.tvtoday.de/",
+      "text": "TV Today"
+    },
+    {
+      "href": "https://www.chip.de/",
+      "text": "Chip"
+    },
+    {
+      "href": "https://weather.com/de-DE/",
+      "text": "The Weather Channel"
+    },
+    {
+      "href": "https://www.finanzen100.de/",
+      "text": "Finanzen100"
+    },
+    {
+      "href": "https://app.adjust.com/1uwuducz",
+      "text": ""
+    },
+    {
+      "href": "https://app.adjust.com/1u43q4rd",
+      "text": ""
+    },
+    {
+      "href": "https://www.focus.de/",
+      "text": ""
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 112,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#333333",
+      "depth": 4,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 134,
+        "x": 235,
+        "y": 8
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "16px 700",
+      "href": "https://www.focus.de/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 134,
+        "x": 235,
+        "y": 8
+      },
+      "color": "#ffffff",
+      "depth": 11,
+      "font": "16px 700",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 28,
+        "w": 180,
+        "x": 995,
+        "y": 18
+      },
+      "color": "#333333",
+      "depth": 10,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 999,
+        "y": 18
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.focus.de/deals/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1004,
+        "y": 23
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 1035,
+        "y": 18
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://focus-abo.de/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1040,
+        "y": 23
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 1071,
+        "y": 18
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.focus.de/kaufberatung/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1076,
+        "y": 23
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 1107,
+        "y": 18
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://www.facebook.com/focus.de",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1112,
+        "y": 23
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 28,
+        "w": 28,
+        "x": 1143,
+        "y": 18
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "16px 400",
+      "href": "https://twitter.com/focusonline",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1148,
+        "y": 23
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 1425,
+        "x": 0,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 7,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 39,
+        "x": 231,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/politik/",
+      "tag": "a",
+      "text": "Politik"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 60,
+        "x": 281,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/finanzen/",
+      "tag": "a",
+      "text": "Finanzen"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 82,
+        "x": 352,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/perspektiven/",
+      "tag": "a",
+      "text": "Perspektiven"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 35,
+        "x": 445,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/earth/",
+      "tag": "a",
+      "text": "Earth"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 48,
+        "x": 491,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/wissen/",
+      "tag": "a",
+      "text": "Wissen"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 73,
+        "x": 550,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/gesundheit/",
+      "tag": "a",
+      "text": "Gesundheit"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 83,
+        "x": 634,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/kultur/",
+      "tag": "a",
+      "text": "Unterhaltung"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 66,
+        "x": 729,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/panorama/",
+      "tag": "a",
+      "text": "Panorama"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 36,
+        "x": 805,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/sport/",
+      "tag": "a",
+      "text": "Sport"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 69,
+        "x": 852,
+        "y": 64
+      },
+      "color": "#ee001c",
+      "depth": 12,
+      "font": "14px 400",
+      "href": "https://www.focus.de/focusplus/",
+      "tag": "a",
+      "text": "FOCUS+"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 43,
+        "x": 922,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/reisen/",
+      "tag": "a",
+      "text": "Reisen"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 31,
+        "x": 976,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/auto/",
+      "tag": "a",
+      "text": "Auto"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 71,
+        "x": 1018,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "14px 400",
+      "href": "https://www.focus.de/immobilien/",
+      "tag": "a",
+      "text": "Immobilien"
+    },
+    {
+      "box": {
+        "h": 51,
+        "w": 53,
+        "x": 1100,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "14px 400",
+      "href": "https://www.focus.de/wetter/",
+      "tag": "a",
+      "text": "Wetter"
+    },
+    {
+      "box": {
+        "h": 46,
+        "w": 30,
+        "x": 1153,
+        "y": 64
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "alt": "vg-wort",
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": 314,
+        "y": 124
+      },
+      "color": "#333333",
+      "depth": 6,
+      "font": "16px 400",
+      "src": "https://burda-forward.met.vgwort.de/na/vgzm.2780155-1f2052f0-2cbe-42c8-b01e-407a0ae8a05c",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 2434,
+        "w": 800,
+        "x": 310,
+        "y": 125
+      },
+      "color": "#333333",
+      "depth": 6,
+      "display": "grid",
+      "font": "16px 400",
+      "grid": "48.3281px 48.3281px 48.3281px 48.3281px 48.3281px 48.3281px 48.3281px 48.3281px 48.3281px 48.3281px 48.3281px 48.3281px",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 800,
+        "x": 310,
+        "y": 125
+      },
+      "color": "#333333",
+      "depth": 8,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 800,
+        "x": 310,
+        "y": 125
+      },
+      "color": "#333333",
+      "depth": 9,
+      "display": "block",
+      "font": "12px 400",
+      "tag": "ol"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 64,
+        "x": 310,
+        "y": 127
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "12px 400",
+      "href": "https://www.focus.de/",
+      "tag": "a",
+      "text": "Nachrichten"
+    },
+    {
+      "box": {
+        "h": 8,
+        "w": 5,
+        "x": 382,
+        "y": 131
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "12px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 31,
+        "x": 395,
+        "y": 127
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "12px 400",
+      "href": "https://www.focus.de/politik/",
+      "tag": "a",
+      "text": "Politik"
+    },
+    {
+      "box": {
+        "h": 8,
+        "w": 5,
+        "x": 435,
+        "y": 131
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "12px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 42,
+        "x": 448,
+        "y": 127
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "12px 400",
+      "href": "https://www.focus.de/politik/ausland/",
+      "tag": "a",
+      "text": "Ausland"
+    },
+    {
+      "box": {
+        "h": 8,
+        "w": 5,
+        "x": 498,
+        "y": 131
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "12px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 71,
+        "x": 511,
+        "y": 127
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "12px 400",
+      "href": "https://www.focus.de/politik/ausland/ukraine-krise/",
+      "tag": "a",
+      "text": "Ukraine-Krise"
+    },
+    {
+      "box": {
+        "h": 8,
+        "w": 5,
+        "x": 590,
+        "y": 131
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "12px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 324,
+        "x": 603,
+        "y": 127
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "12px 400",
+      "tag": "h1",
+      "text": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“"
+    },
+    {
+      "box": {
+        "h": 1587,
+        "w": 800,
+        "x": 310,
+        "y": 152
+      },
+      "color": "#333333",
+      "depth": 8,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "article"
+    },
+    {
+      "box": {
+        "h": 769,
+        "w": 800,
+        "x": 310,
+        "y": 152
+      },
+      "color": "#333333",
+      "depth": 9,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "header"
+    },
+    {
+      "box": {
+        "h": 89,
+        "w": 800,
+        "x": 310,
+        "y": 178
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "28px 700",
+      "tag": "h2",
+      "text": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“"
+    },
+    {
+      "alt": "Russia Ukraine Military Operation Letters 8350686 29.12.2022 Russian soldiers open letters addressed to front-line troop",
+      "background": "#ffffff",
+      "box": {
+        "h": 450,
+        "w": 800,
+        "x": 310,
+        "y": 266
+      },
+      "color": "#333333",
+      "depth": 14,
+      "font": "16px 400",
+      "src": "https://quadro.burda-forward.de/ctf/18e0857e-0eca-4072-b9e4-5ba5ca1304c8.4a1da8a3-ca0e-4a7b-88ac-23a2199b1f24.jpeg",
+      "tag": "img"
+    },
+    {
+      "alt": "FOL",
+      "box": {
+        "h": 48,
+        "w": 48,
+        "x": 310,
+        "y": 811
+      },
+      "color": "#333333",
+      "depth": 16,
+      "font": "16px 400",
+      "src": "https://quadro.burda-forward.de/ctf/39cbd010-8ff2-4a3c-b84c-ee8e902a5bd7.321aa3ea-d640-443e-aa88-1955ba60c70b.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 128,
+        "x": 374,
+        "y": 824
+      },
+      "color": "#156fbc",
+      "depth": 13,
+      "font": "16px 700",
+      "href": "https://www.focus.de/autoren/paul-nikolas-hinz_68fd3554-53d9-4191-9c33-46227a353c44.html",
+      "tag": "a",
+      "text": "Paul Nikolas Hinz"
+    },
+    {
+      "box": {
+        "h": 30,
+        "w": 220,
+        "x": 890,
+        "y": 875
+      },
+      "color": "#333333",
+      "depth": 14,
+      "display": "flex",
+      "flex": "row",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 890,
+        "y": 875
+      },
+      "color": "#333333",
+      "depth": 16,
+      "font": "16px 400",
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "tag": "a",
+      "text": "Kommentare"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 896,
+        "y": 881
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 928,
+        "y": 875
+      },
+      "color": "#333333",
+      "depth": 16,
+      "font": "16px 400",
+      "href": "https://www.facebook.com/sharer/sharer.php",
+      "tag": "a",
+      "text": "Bei Facebook teilen"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 934,
+        "y": 881
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 966,
+        "y": 875
+      },
+      "color": "#333333",
+      "depth": 16,
+      "font": "16px 400",
+      "href": "https://twitter.com/intent/tweet",
+      "tag": "a",
+      "text": "Bei Twitter teilen"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 972,
+        "y": 881
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 1004,
+        "y": 875
+      },
+      "color": "#333333",
+      "depth": 16,
+      "font": "16px 400",
+      "href": "mailto:",
+      "tag": "a",
+      "text": "E-Mail verschicken"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1010,
+        "y": 881
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 1042,
+        "y": 875
+      },
+      "color": "#333333",
+      "depth": 16,
+      "font": "16px 400",
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "tag": "a",
+      "text": "Print"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1048,
+        "y": 881
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#c7e7e2",
+      "box": {
+        "h": 30,
+        "w": 30,
+        "x": 1080,
+        "y": 875
+      },
+      "color": "#333333",
+      "depth": 16,
+      "font": "16px 400",
+      "href": "mailto:redaktion@focus.de",
+      "tag": "a",
+      "text": "Feedback"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 1086,
+        "y": 881
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 32,
+        "w": 264,
+        "x": 310,
+        "y": 1023
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "12px 600",
+      "href": "https://google.com/preferences/source",
+      "tag": "a",
+      "text": "FOCUS online bei Google bevorzugen"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 18,
+        "x": 319,
+        "y": 1030
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "12px 600",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 15,
+        "x": 586,
+        "y": 1031
+      },
+      "color": "#666666",
+      "depth": 12,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 96,
+        "w": 800,
+        "x": 310,
+        "y": 1079
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Rybar, der in Wahrheit Michail Swintschuk heißt und dessen Telegram-Kanal 1,5 Millionen Follower hat, schreibt zu der Frage, wie „Ende 2026 die Lage“ im Ukraine-Krieg ist. Er zitiere einen Kommandeur,"
+    },
+    {
+      "box": {
+        "h": 96,
+        "w": 764,
+        "x": 330,
+        "y": 1215
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "„Heute hat mir ein Soldat mit Tränen in den Augen gedankt. Er hat zum ersten Mal seit 16 Tagen etwas zu Essen bekommen. Andere liegen hier, leiden unter ihren Verletzungen, voller Verzweiflung. Sie bi"
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 800,
+        "x": 310,
+        "y": 1335
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "„Diese Probleme sind allgegenwärtig“"
+    },
+    {
+      "box": {
+        "h": 72,
+        "w": 800,
+        "x": 310,
+        "y": 1381
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Rybar schreibt, er könne das Einsatzgebiet und die Einheit des Kommandeurs nennen. „Doch das ist egal - aus einem einfachen Grund: Diese Probleme sind allgegenwärtig.“ Vor allem fehle es den Truppen a"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 800,
+        "x": 310,
+        "y": 1477
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "„Sie glauben mir nicht?“, schreibt Rybar weiter. „Dann fragen sie einen beliebigen Kommandeur an der Front.“ Es sei sehr wahrscheinlich, dass dessen Schilderung noch viel drastischer ausfalle."
+    },
+    {
+      "box": {
+        "h": 22,
+        "w": 800,
+        "x": 310,
+        "y": 1549
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "16px 700",
+      "tag": "h2",
+      "text": "Verlust der Kampffähigkeit"
+    },
+    {
+      "box": {
+        "h": 72,
+        "w": 800,
+        "x": 310,
+        "y": 1595
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Schwere Drohnen seien mittlerweile unerlässlich für die Belieferung der Soldaten an der Front, so der Militärblogger. Die Ukrainer hätten davon immer noch genug im Einsatz. „Eine Angriffseinheit verli"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 800,
+        "x": 310,
+        "y": 1691
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "Vor diesem Umstand habe selbst Präsident Wladimir Putin schon vor einem Jahr gewarnt. Passiert sei trotzdem nichts. „Vielleicht erklärt das so einiges“, schließt Rybar seine Ausführungen."
+    },
+    {
+      "background": "#156fbc",
+      "box": {
+        "h": 66,
+        "w": 189,
+        "x": 734,
+        "y": 1783
+      },
+      "color": "#ffffff",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "button",
+      "text": "Kommentare öffnen"
+    },
+    {
+      "box": {
+        "h": 268,
+        "w": 356,
+        "x": 327,
+        "y": 1925
+      },
+      "color": "#333333",
+      "depth": 14,
+      "font": "16px 400",
+      "role": "region",
+      "tag": "div",
+      "text": "Video zeigt US-Angriff auf Handelsschiff im Golf von Oman Samstag, 28.11.2026 | 11:39 Ukrainische Armee erhält deutsche Lynx-Schützenpanzer Samstag, 28.11.2026 | 09:04 Fünf Nato-Staaten bestellen mehr"
+    },
+    {
+      "box": {
+        "h": 149,
+        "w": 356,
+        "x": 327,
+        "y": 1925
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 45,
+        "w": 356,
+        "x": 327,
+        "y": 1925
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.focus.de/politik/ausland/video-zeigt-us-angriff-auf-handelsschiff-im-golf-von-oman_aa1eb1d8-c52a-48ec-a5db-ca1837964a33.html",
+      "tag": "a",
+      "text": "Video zeigt US-Angriff auf Handelsschiff im Golf von Oman Samstag, 28.11.2026 | 11:39"
+    },
+    {
+      "box": {
+        "h": 45,
+        "w": 356,
+        "x": 327,
+        "y": 1978
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.focus.de/politik/ausland/kiew-holt-den-deutschen-schuetzenpanzer-kf-41-lynx-von-rheinmetall-in-die-armee-die-ukraine-nimmt-das-fahrzeug-offiziell-in-dienst_a384671c-22ed-4793-a93f-8d5670c80d5c.html",
+      "tag": "a",
+      "text": "Ukrainische Armee erhält deutsche Lynx-Schützenpanzer Samstag, 28.11.2026 | 09:04"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 356,
+        "x": 327,
+        "y": 2030
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.focus.de/politik/ausland/finnland-ruestet-den-hohen-norden-auf-und-kauft-160-schwedische-kampffahrzeuge-fuer-2-8-milliarden-euro-die-streitkraefte-sollen-staerker-werden_c216f3f6-d795-4781-8dcb-ae5f0d4529fd.html",
+      "tag": "a",
+      "text": "Fünf Nato-Staaten bestellen mehr als 430 schwedische CV90 Samstag, 28.11.2026 | 09:03"
+    },
+    {
+      "box": {
+        "h": 189,
+        "w": 356,
+        "x": 683,
+        "y": 1925
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 45,
+        "w": 356,
+        "x": 683,
+        "y": 1925
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.focus.de/politik/ausland/deutschland-erhaelt-zugriff-auf-delta-kiews-gefechtssystem-von-der-front-die-bundeswehr-soll-die-ukrainische-software-im-ernstfall-nutzen_32878ad9-5f60-4393-bf10-4640506cb90c.html",
+      "tag": "a",
+      "text": "Deutschland erhält Zugang zu ukrainischem Gefechtssystem Samstag, 28.11.2026 | 09:02"
+    },
+    {
+      "box": {
+        "h": 45,
+        "w": 356,
+        "x": 683,
+        "y": 1978
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.focus.de/politik/ausland/ein-ex-general-will-240-verstaubende-flugzeuge-an-die-ukraine-abgeben-die-maschinen-stehen-ungenutzt-herum-statt-kiew-im-krieg-zu-helfen_383af187-ae64-4be6-8ea3-6af19b2498dc.html",
+      "tag": "a",
+      "text": "Ex-US-General fordert ausgemusterte F-15 für die Ukraine Samstag, 28.11.2026 | 09:01"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 356,
+        "x": 683,
+        "y": 2030
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.focus.de/politik/ausland/russlands-lada-u-boote-kommen-nach-fast-30-jahren-entwicklung-nicht-aus-der-pannenzone-die-marine-kaempft-weiter-mit-technischen-maengeln_46ea1027-5415-4c23-a82b-3f21a589654a.html",
+      "tag": "a",
+      "text": "Lada-Klasse: Russlands leise U-Boote bleiben problematisch Samstag, 28.11.2026 | 09:01"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 24,
+        "x": 679,
+        "y": 2094
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 96,
+        "x": 703,
+        "y": 2093
+      },
+      "color": "#156fbc",
+      "depth": 19,
+      "font": "12px 700",
+      "href": "https://www.focus.de/politik/ausland/",
+      "tag": "a",
+      "text": "Mehr zu Ausland"
+    },
+    {
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": 327,
+        "y": 1925
+      },
+      "color": "#333333",
+      "depth": 15,
+      "font": "16px 400",
+      "role": "status",
+      "tag": "p",
+      "text": "Folie 1 von 2"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 447,
+        "y": 2157
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 455,
+        "y": 2165
+      },
+      "color": "#333333",
+      "depth": 18,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 527,
+        "y": 2157
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 535,
+        "y": 2165
+      },
+      "color": "#333333",
+      "depth": 18,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 263,
+        "w": 356,
+        "x": 737,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 14,
+      "font": "16px 400",
+      "role": "region",
+      "tag": "div",
+      "text": "Adventskalender 2026 24 Türchen und Gewinne im Wert von 33.000 Euro Spelling Hex Spelling Hex testet täglich das Sprachgefühl HelloWords Das tägliches Wortspiel: jeden Tag ein neues Rätsel Solitär Jet"
+    },
+    {
+      "box": {
+        "h": 164,
+        "w": 356,
+        "x": 737,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 356,
+        "x": 737,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://games.focus.de/adventskalender/",
+      "tag": "a",
+      "text": "Adventskalender 2026 24 Türchen und Gewinne im Wert von 33.000 Euro"
+    },
+    {
+      "alt": "Adventskalender 2026",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 737,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/0545eb03-faf3-46ab-9aaa-d772869dadaf.ec21c2f7-9224-4471-bfc3-cabde240204e.jpg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 356,
+        "x": 737,
+        "y": 1988
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://games.focus.de/spelling-hex/",
+      "tag": "a",
+      "text": "Spelling Hex Spelling Hex testet täglich das Sprachgefühl"
+    },
+    {
+      "alt": "Spelling Hex",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 737,
+        "y": 1988
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/74f5f38f-149e-48a6-99cd-759ae480b593.f7e12d38-6c6f-4892-8a0e-e95f1eb08e7f.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 49,
+        "w": 356,
+        "x": 737,
+        "y": 2046
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://games.focus.de/hellowords/",
+      "tag": "a",
+      "text": "HelloWords Das tägliches Wortspiel: jeden Tag ein neues Rätsel"
+    },
+    {
+      "alt": "Hello Words",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 737,
+        "y": 2046
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/6b058c0d-ac5f-411f-9dbe-bedd596fd2ab.c2e0009c-7e66-4b24-8ac4-f352cbcd2a7f.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 164,
+        "w": 356,
+        "x": 1093,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 356,
+        "x": 1093,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://games.focus.de/solitaer/",
+      "tag": "a",
+      "text": "Solitär Jetzt Solitär kostenlos online spielen"
+    },
+    {
+      "alt": "Solitär",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 1093,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/22b9ca86-ebe0-4b39-a90f-efcaf5975410.7510c846-fdc4-4d92-a297-ff0a8348b947.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 356,
+        "x": 1093,
+        "y": 1988
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://games.focus.de/wortblitz/",
+      "tag": "a",
+      "text": "Wortblitz Schnell denken und Wörter finden"
+    },
+    {
+      "alt": "Wortblitz",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 1093,
+        "y": 1988
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/8823ca59-cc37-474e-b75d-b0d84c255427.166fe36c-0013-483f-b707-962c08954efd.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 49,
+        "w": 356,
+        "x": 1093,
+        "y": 2046
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://games.focus.de/kreuzwortraetsel/",
+      "tag": "a",
+      "text": "Kreuzworträtsel Täglich ein neues Kreuzworträtsel kostenlos online"
+    },
+    {
+      "alt": "Kreuzworträtsel",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 1093,
+        "y": 2046
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/fa7ee3c6-d89e-41f6-8799-a1bc245564d0.8ebf0432-9f01-4b2c-9627-04c5ee0619bb.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 127,
+        "w": 356,
+        "x": 1449,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 70,
+        "w": 356,
+        "x": 1449,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://games.focus.de/mahjong/",
+      "tag": "a",
+      "text": "Mahjong Der Klassiker zum Abschalten: Kostenlos online spielen"
+    },
+    {
+      "alt": "Mahjong",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 1449,
+        "y": 1940
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/3c50f2c9-0f73-4247-b788-a9bb53936261.1361aded-4b45-4bf7-8d58-8950ea1a7f52.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 49,
+        "w": 356,
+        "x": 1449,
+        "y": 2008
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://games.focus.de/sudoku/",
+      "tag": "a",
+      "text": "Sudoku Jetzt Sodoku online kostenlos spielen"
+    },
+    {
+      "alt": "Sudoku",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 1449,
+        "y": 2008
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/234b1456-5150-4a3a-a8fd-b6b27bdc6a45.1fdea396-4b07-4b3c-9d3e-0cc6ab12cedc.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": 737,
+        "y": 1930
+      },
+      "color": "#333333",
+      "depth": 15,
+      "font": "16px 400",
+      "role": "status",
+      "tag": "p",
+      "text": "Folie 1 von 3"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 848,
+        "y": 2157
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 856,
+        "y": 2165
+      },
+      "color": "#333333",
+      "depth": 18,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 946,
+        "y": 2157
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 954,
+        "y": 2165
+      },
+      "color": "#333333",
+      "depth": 18,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 264,
+        "w": 219,
+        "x": 327,
+        "y": 2261
+      },
+      "color": "#333333",
+      "depth": 14,
+      "font": "16px 400",
+      "role": "region",
+      "tag": "div",
+      "text": "Stromvergleich Stromtarife vergleichen und sparen Ökostrom Der Umwelt zuliebe - Unser Ökostromvergleich Gasvergleich Günstige Gas- und Ökogastarife vergleichen Alle Tarifvergleiche"
+    },
+    {
+      "box": {
+        "h": 264,
+        "w": 219,
+        "x": 327,
+        "y": 2261
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 70,
+        "w": 219,
+        "x": 327,
+        "y": 2261
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://tarife.focus.de/stromtarif-vergleich/",
+      "tag": "a",
+      "text": "Stromvergleich Stromtarife vergleichen und sparen"
+    },
+    {
+      "alt": "Tarifvergleiche-Stromtarife",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 327,
+        "y": 2271
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/0a8785af-1a8f-4931-a8bb-ab13c90ac58d.7c0d7e83-f363-43f0-a3fc-d3590d27eea1.jpg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 70,
+        "w": 219,
+        "x": 327,
+        "y": 2339
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://tarife.focus.de/oekostrom-vergleich/",
+      "tag": "a",
+      "text": "Ökostrom Der Umwelt zuliebe - Unser Ökostromvergleich"
+    },
+    {
+      "alt": "Tarifvergleiche-Oekostrom",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 327,
+        "y": 2349
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/14932973-50e8-4284-875c-039c1aadfe98.867dcf6b-f48e-453d-a9aa-20d305135443.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 69,
+        "w": 219,
+        "x": 327,
+        "y": 2417
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://tarife.focus.de/gastarif-vergleich/",
+      "tag": "a",
+      "text": "Gasvergleich Günstige Gas- und Ökogastarife vergleichen"
+    },
+    {
+      "alt": "Tarifvergleiche-Gasvergleich",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 327,
+        "y": 2427
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/08364b3f-9cf6-4ed1-880d-09e355e1fb07.0770470a-63bc-41c2-9a25-0364709a6ffd.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 24,
+        "x": 323,
+        "y": 2506
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 114,
+        "x": 347,
+        "y": 2505
+      },
+      "color": "#156fbc",
+      "depth": 19,
+      "font": "12px 700",
+      "href": "https://tarife.focus.de/",
+      "tag": "a",
+      "text": "Alle Tarifvergleiche"
+    },
+    {
+      "box": {
+        "h": 275,
+        "w": 219,
+        "x": 600,
+        "y": 2250
+      },
+      "color": "#333333",
+      "depth": 14,
+      "font": "16px 400",
+      "role": "region",
+      "tag": "div",
+      "text": "Girokonto-Vergleich Konten mit den besten Leistungen und Konditionen Direktbank-Vergleich Die besten Onlinebanken und ihre Leistungen Festgeld-Vergleich Zinskonten mit den besten Konditionen Tagesgeld"
+    },
+    {
+      "box": {
+        "h": 224,
+        "w": 219,
+        "x": 600,
+        "y": 2250
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 70,
+        "w": 219,
+        "x": 600,
+        "y": 2250
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://girokonto.focus.de/",
+      "tag": "a",
+      "text": "Girokonto-Vergleich Konten mit den besten Leistungen und Konditionen"
+    },
+    {
+      "box": {
+        "h": 70,
+        "w": 219,
+        "x": 600,
+        "y": 2328
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://girokonto.focus.de/direktbank-vergleich",
+      "tag": "a",
+      "text": "Direktbank-Vergleich Die besten Onlinebanken und ihre Leistungen"
+    },
+    {
+      "box": {
+        "h": 69,
+        "w": 219,
+        "x": 600,
+        "y": 2406
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://festgeld.focus.de/",
+      "tag": "a",
+      "text": "Festgeld-Vergleich Zinskonten mit den besten Konditionen"
+    },
+    {
+      "box": {
+        "h": 203,
+        "w": 219,
+        "x": 820,
+        "y": 2250
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 48,
+        "w": 219,
+        "x": 820,
+        "y": 2250
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://tagesgeld.focus.de/",
+      "tag": "a",
+      "text": "Tagesgeld-Vergleich Beste Zinsen auf Tagesgeldkonten"
+    },
+    {
+      "box": {
+        "h": 70,
+        "w": 219,
+        "x": 820,
+        "y": 2306
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://online-broker-vergleich.focus.de/",
+      "tag": "a",
+      "text": "Depot-Vergleich Online-Broker mit den besten Leistungen"
+    },
+    {
+      "box": {
+        "h": 69,
+        "w": 219,
+        "x": 820,
+        "y": 2384
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://etf-sparplan.focus.de/",
+      "tag": "a",
+      "text": "ETF-Sparplan-Vergleich Banken mit idealen Leistungen für ETF-Sparpläne"
+    },
+    {
+      "box": {
+        "h": 125,
+        "w": 219,
+        "x": 1039,
+        "y": 2250
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 70,
+        "w": 219,
+        "x": 1039,
+        "y": 2250
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://kreditkarte.focus.de/vergleich",
+      "tag": "a",
+      "text": "Kreditkarten-Vergleich Kostenlose Kreditkarten, für Reisen oder mit Versicherungen"
+    },
+    {
+      "box": {
+        "h": 47,
+        "w": 219,
+        "x": 1039,
+        "y": 2328
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.focus.de/rechner/brutto-netto-rechner_9cc83ea7-7aad-4aae-baef-13601ae093a5.html",
+      "tag": "a",
+      "text": "Brutto-Netto-Rechner Berechnen Sie Ihr Netto-Gehalt"
+    },
+    {
+      "box": {
+        "h": 1,
+        "w": 1,
+        "x": 600,
+        "y": 2250
+      },
+      "color": "#333333",
+      "depth": 15,
+      "font": "16px 400",
+      "role": "status",
+      "tag": "p",
+      "text": "Folie 1 von 3"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 643,
+        "y": 2490
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 651,
+        "y": 2498
+      },
+      "color": "#333333",
+      "depth": 18,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 36,
+        "w": 36,
+        "x": 741,
+        "y": 2490
+      },
+      "color": "#333333",
+      "depth": 17,
+      "font": "16px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 749,
+        "y": 2498
+      },
+      "color": "#333333",
+      "depth": 18,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 264,
+        "w": 219,
+        "x": 874,
+        "y": 2261
+      },
+      "color": "#333333",
+      "depth": 14,
+      "font": "16px 400",
+      "role": "region",
+      "tag": "div",
+      "text": "Photovoltaik Angebote für Solaranlagen Solarrechner Photovoltaik-Rechner Angebotscheck Angebotsvergleich für Solaranlagen Mehr zu Solaranlagen"
+    },
+    {
+      "box": {
+        "h": 224,
+        "w": 219,
+        "x": 874,
+        "y": 2261
+      },
+      "color": "#333333",
+      "depth": 17,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 219,
+        "x": 874,
+        "y": 2261
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.solaranlagen-portal.com/photovoltaik",
+      "tag": "a",
+      "text": "Photovoltaik Angebote für Solaranlagen"
+    },
+    {
+      "alt": "Solaranlagenportal",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 874,
+        "y": 2261
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/54dc1fc6-0bf0-4ace-a213-fd1008260216.3a961591-b897-4520-bf4b-071f3c94dd08.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 50,
+        "w": 219,
+        "x": 874,
+        "y": 2319
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.solaranlagen-portal.com/photovoltaik",
+      "tag": "a",
+      "text": "Solarrechner Photovoltaik-Rechner"
+    },
+    {
+      "alt": "Solaranlagenrechner",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 874,
+        "y": 2319
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/62c8a34f-46e1-4785-a8e9-4e998c108585.497f81de-c9ad-42c7-947e-5803cf13be3d.png",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 69,
+        "w": 219,
+        "x": 874,
+        "y": 2377
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "12px 400",
+      "href": "https://www.solaranlagen-portal.com/photovoltaik/angebotsvergleich",
+      "tag": "a",
+      "text": "Angebotscheck Angebotsvergleich für Solaranlagen"
+    },
+    {
+      "alt": "Solaranlagen-Angebotscheck",
+      "box": {
+        "h": 45,
+        "w": 56,
+        "x": 874,
+        "y": 2387
+      },
+      "color": "#333333",
+      "depth": 22,
+      "font": "12px 400",
+      "src": "https://quadro.burda-forward.de/ctf/71bf212c-0d61-40fc-9bea-0602a73aeef5.9e45d901-0854-4aa6-bca8-ef38bee2598a.jpg",
+      "tag": "img"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 24,
+        "x": 870,
+        "y": 2466
+      },
+      "color": "#333333",
+      "depth": 19,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 125,
+        "x": 894,
+        "y": 2465
+      },
+      "color": "#156fbc",
+      "depth": 19,
+      "font": "12px 700",
+      "href": "https://www.solaranlagen-portal.com/",
+      "tag": "a",
+      "text": "Mehr zu Solaranlagen"
+    },
+    {
+      "background": "#ffffff",
+      "box": {
+        "h": 24,
+        "w": 24,
+        "x": 2011,
+        "y": 30
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "0px 400",
+      "tag": "button"
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 20,
+        "x": 2011,
+        "y": 32
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "0px 400",
+      "tag": "svg"
+    },
+    {
+      "background": "#156fbc",
+      "box": {
+        "h": 50,
+        "w": 180,
+        "x": 1455,
+        "y": 162
+      },
+      "color": "#ffffff",
+      "depth": 13,
+      "font": "14px 700",
+      "tag": "button",
+      "text": "Anmelden"
+    },
+    {
+      "box": {
+        "h": 428,
+        "w": 1425,
+        "x": 0,
+        "y": 2623
+      },
+      "color": "#333333",
+      "depth": 3,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "footer"
+    },
+    {
+      "box": {
+        "h": 163,
+        "w": 195,
+        "x": 225,
+        "y": 2639
+      },
+      "color": "#333333",
+      "depth": 9,
+      "display": "block",
+      "font": "10px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 132,
+        "x": 235,
+        "y": 2663
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.facebook.com/focus.de",
+      "tag": "a",
+      "text": "FOCUS online Facebook"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 235,
+        "y": 2664
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 94,
+        "x": 235,
+        "y": 2684
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://x.com/focusonline",
+      "tag": "a",
+      "text": "FOCUS online X"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 235,
+        "y": 2686
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 131,
+        "x": 235,
+        "y": 2706
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.instagram.com/focus_online",
+      "tag": "a",
+      "text": "FOCUS online Instagram"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 235,
+        "y": 2707
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 124,
+        "x": 235,
+        "y": 2727
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.youtube.com/@focusonline",
+      "tag": "a",
+      "text": "FOCUS online Youtube"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 235,
+        "y": 2729
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 133,
+        "x": 235,
+        "y": 2749
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.whatsapp.com/channel/0029Va5KfQULtOjLuLWhOy3x",
+      "tag": "a",
+      "text": "FOCUS online Whatsapp"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 235,
+        "y": 2750
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 18,
+        "w": 116,
+        "x": 235,
+        "y": 2770
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.tiktok.com/@focus_online",
+      "tag": "a",
+      "text": "FOCUS online Tiktok"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 16,
+        "x": 235,
+        "y": 2772
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 66,
+        "w": 195,
+        "x": 420,
+        "y": 2639
+      },
+      "color": "#333333",
+      "depth": 9,
+      "display": "block",
+      "font": "10px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 50,
+        "x": 430,
+        "y": 2665
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.amazon.de/FOCUS-Online-Nachrichten-schnelle-News/dp/B00AQJYAJC/ref=sr_1_1",
+      "tag": "a",
+      "text": "Kindle-App"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 97,
+        "x": 430,
+        "y": 2681
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.focus.de/digital/internet/benachrichtigungen-so-verpassen-sie-auf-pc-oder-mac-keine-eilmeldung-mehr_id_4559021.html",
+      "tag": "a",
+      "text": "Desktop Notifications"
+    },
+    {
+      "box": {
+        "h": 114,
+        "w": 195,
+        "x": 615,
+        "y": 2639
+      },
+      "color": "#333333",
+      "depth": 9,
+      "display": "block",
+      "font": "10px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 96,
+        "x": 625,
+        "y": 2665
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.focus.de/rechner/brutto-netto-rechner_9cc83ea7-7aad-4aae-baef-13601ae093a5.html",
+      "tag": "a",
+      "text": "Brutto-Netto-Rechner"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 73,
+        "x": 625,
+        "y": 2681
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.focus.de/finanzen/karriere/gehaltsvergleich-2025-so-gut-verdienen-sie-im-vergleich-zu-anderen-in-deutschland_cf887f1e-bfec-4980-b175-efef654db57f.html",
+      "tag": "a",
+      "text": "Gehaltsvergleich"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 84,
+        "x": 625,
+        "y": 2697
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.focus.de/rechner/spritkostenrechner-spritkosten-berechnen_c7e9637b-b94f-477b-be6b-f6d61e5ce73f.html",
+      "tag": "a",
+      "text": "Spritkostenrechner"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 51,
+        "x": 625,
+        "y": 2713
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.focus.de/rechner/zinsrechner-zinsen-online-berechnen_4e747af8-b1b7-49de-95ee-09b4a1ea03b3.html",
+      "tag": "a",
+      "text": "Zinsrechner"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 63,
+        "x": 625,
+        "y": 2729
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.focus.de/finanzen/altersvorsorge/altersvorsorge-rentenrechner-so-viel-geld-bekommen-sie-im-alter_2cbbcd84-4f61-4701-97ac-7b179350cd6b.html",
+      "tag": "a",
+      "text": "Rentenrechner"
+    },
+    {
+      "box": {
+        "h": 162,
+        "w": 195,
+        "x": 810,
+        "y": 2639
+      },
+      "color": "#333333",
+      "depth": 9,
+      "display": "block",
+      "font": "10px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 110,
+        "x": 820,
+        "y": 2665
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://krankenkassen.focus.de/",
+      "tag": "a",
+      "text": "Krankenkassen-Vergleich"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 96,
+        "x": 820,
+        "y": 2681
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://kreditkarte.focus.de/vergleich",
+      "tag": "a",
+      "text": "Kreditkarten-Vergleich"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 88,
+        "x": 820,
+        "y": 2697
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://girokonto.focus.de/",
+      "tag": "a",
+      "text": "Girokonto-Vergleich"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 90,
+        "x": 820,
+        "y": 2713
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://tagesgeld.focus.de/",
+      "tag": "a",
+      "text": "Tagesgeld-Vergleich"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 82,
+        "x": 820,
+        "y": 2729
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://festgeld.focus.de/",
+      "tag": "a",
+      "text": "Festgeld-Vergleich"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 69,
+        "x": 820,
+        "y": 2745
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://tarife.focus.de/",
+      "tag": "a",
+      "text": "Tarif -Vergleiche"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 104,
+        "x": 820,
+        "y": 2761
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://etf-sparplan.focus.de/",
+      "tag": "a",
+      "text": "ETF-Sparplan-Vergleich"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 71,
+        "x": 820,
+        "y": 2777
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://online-broker-vergleich.focus.de/",
+      "tag": "a",
+      "text": "Depot-Vergleich"
+    },
+    {
+      "box": {
+        "h": 114,
+        "w": 195,
+        "x": 1005,
+        "y": 2639
+      },
+      "color": "#333333",
+      "depth": 9,
+      "display": "block",
+      "font": "10px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 24,
+        "x": 1015,
+        "y": 2665
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://www.focus.de/panorama/lotto/",
+      "tag": "a",
+      "text": "Lotto"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 34,
+        "x": 1015,
+        "y": 2681
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://games.focus.de/sudoku/",
+      "tag": "a",
+      "text": "Sudoku"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 70,
+        "x": 1015,
+        "y": 2697
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://games.focus.de/kreuzwortraetsel/",
+      "tag": "a",
+      "text": "Kreuzworträtsel"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 28,
+        "x": 1015,
+        "y": 2713
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://games.focus.de/solitaer/",
+      "tag": "a",
+      "text": "Solitär"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 82,
+        "x": 1015,
+        "y": 2729
+      },
+      "color": "#333333",
+      "depth": 11,
+      "font": "10px 400",
+      "href": "https://games.focus.de/",
+      "tag": "a",
+      "text": "Gratis Onlinespiele"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 122,
+        "x": 235,
+        "y": 2808
+      },
+      "color": "#333333",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "https://app.adjust.com/1uwuducz",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 122,
+        "x": 235,
+        "y": 2808
+      },
+      "color": "#333333",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 122,
+        "x": 365,
+        "y": 2808
+      },
+      "color": "#333333",
+      "depth": 9,
+      "font": "16px 400",
+      "href": "https://app.adjust.com/1u43q4rd",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 35,
+        "w": 122,
+        "x": 365,
+        "y": 2808
+      },
+      "color": "#333333",
+      "depth": 10,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 701,
+        "x": 235,
+        "y": 2876
+      },
+      "color": "#333333",
+      "depth": 9,
+      "display": "block",
+      "font": "10px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 16,
+        "w": 701,
+        "x": 235,
+        "y": 2876
+      },
+      "color": "#333333",
+      "depth": 10,
+      "display": "block",
+      "font": "10px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 73,
+        "x": 235,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "href": "https://focus-abo.de/focus-zwischenseite-auswahl/",
+      "tag": "a",
+      "text": "Focus-Heft-Abo"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 48,
+        "x": 315,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "href": "https://nl.focus.de/",
+      "tag": "a",
+      "text": "Newsletter"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 34,
+        "x": 371,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "href": "https://www.focus.de/intern/archiv/kontakt-so-erreichen-sie-uns_aid_751155.html",
+      "tag": "a",
+      "text": "Kontakt"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 89,
+        "x": 414,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "href": "https://www.focus.de/static/datenschutzhinweis_6b402455-ac80-4481-a2e0-259370ca1830.html",
+      "tag": "a",
+      "text": "Datenschutzhinweis"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 113,
+        "x": 510,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "10px 400",
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "tag": "a",
+      "text": "Datenschutzeinstellungen"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 20,
+        "x": 631,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "href": "https://www.focus.de/intern/agb-der-focus-online-group-gmbh-agb-focus-online-group-gmbh_id_10064693.html",
+      "tag": "a",
+      "text": "AGB"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 49,
+        "x": 659,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "href": "https://www.focus.de/intern/impressum/",
+      "tag": "a",
+      "text": "Impressum"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 90,
+        "x": 716,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "href": "https://www.focus.de/static/transparenzberichte_9aa3f4c0-845e-48a2-ac35-42743026fa9a.html",
+      "tag": "a",
+      "text": "Transparenzberichte"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 64,
+        "x": 813,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 13,
+      "font": "10px 400",
+      "href": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "tag": "a",
+      "text": "Utiq verwalten"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 42,
+        "x": 885,
+        "y": 2878
+      },
+      "color": "#333333",
+      "depth": 12,
+      "font": "10px 400",
+      "href": "https://www.burda-forward.de/advertising/werbemoeglichkeiten",
+      "tag": "a",
+      "text": "Inserieren"
+    },
+    {
+      "box": {
+        "h": 34,
+        "w": 956,
+        "x": 235,
+        "y": 2974
+      },
+      "color": "#333333",
+      "depth": 7,
+      "display": "block",
+      "font": "10px 400",
+      "tag": "nav"
+    },
+    {
+      "box": {
+        "h": 15,
+        "w": 956,
+        "x": 235,
+        "y": 2993
+      },
+      "color": "#156fbc",
+      "depth": 8,
+      "display": "block",
+      "font": "10px 400",
+      "tag": "ul"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 37,
+        "x": 235,
+        "y": 2994
+      },
+      "color": "#156fbc",
+      "depth": 10,
+      "font": "10px 400",
+      "href": "https://www.cinema.de/",
+      "tag": "a",
+      "text": "CINEMA"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 56,
+        "x": 280,
+        "y": 2994
+      },
+      "color": "#156fbc",
+      "depth": 10,
+      "font": "10px 400",
+      "href": "https://www.fitforfun.de/",
+      "tag": "a",
+      "text": "FIT FOR FUN"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 33,
+        "x": 344,
+        "y": 2994
+      },
+      "color": "#156fbc",
+      "depth": 10,
+      "font": "10px 400",
+      "href": "https://www.bunte.de/",
+      "tag": "a",
+      "text": "BUNTE"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 43,
+        "x": 385,
+        "y": 2994
+      },
+      "color": "#156fbc",
+      "depth": 10,
+      "font": "10px 400",
+      "href": "https://www.tvtoday.de/",
+      "tag": "a",
+      "text": "TV Today"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 21,
+        "x": 436,
+        "y": 2994
+      },
+      "color": "#156fbc",
+      "depth": 10,
+      "font": "10px 400",
+      "href": "https://www.chip.de/",
+      "tag": "a",
+      "text": "Chip"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 92,
+        "x": 464,
+        "y": 2994
+      },
+      "color": "#156fbc",
+      "depth": 10,
+      "font": "10px 400",
+      "href": "https://weather.com/de-DE/",
+      "tag": "a",
+      "text": "The Weather Channel"
+    },
+    {
+      "box": {
+        "h": 12,
+        "w": 55,
+        "x": 564,
+        "y": 2994
+      },
+      "color": "#156fbc",
+      "depth": 10,
+      "font": "10px 400",
+      "href": "https://www.finanzen100.de/",
+      "tag": "a",
+      "text": "Finanzen100"
+    },
+    {
+      "box": {
+        "h": 19,
+        "w": 51,
+        "x": 235,
+        "y": 3027
+      },
+      "color": "#333333",
+      "depth": 6,
+      "font": "16px 400",
+      "href": "https://www.focus.de/",
+      "tag": "a"
+    },
+    {
+      "box": {
+        "h": 900,
+        "w": 1425,
+        "x": 0,
+        "y": 0
+      },
+      "color": "#333333",
+      "depth": 2,
+      "font": "16px 400",
+      "role": "dialog",
+      "tag": "div"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 900,
+    "w": 1425
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "Politik Finanzen Perspektiven Earth Wissen Gesundheit Unterhaltung Panorama Sport FOCUS+ Reisen Auto Immobilien Wetter ANZEIGE ANZEIGE ANZEIGE Nachrichten Politik Ausland Ukraine-Krise Russen an der Front: „Monate ohne Essen, Munition, Medizin“ Militärblogger schildert Russen an der Front: „Monate ohne Essen, Munition, Medizin“ Russische Soldaten im Einsatz in der Ukraine IMAGO/SNA Niko Hinz Paul Nikolas Hinz Samstag, 28.11.2026, 13:23 Kommentare Bei Facebook teilen Bei Twitter teilen E-Mail verschicken Print Feedback Der russische Militärblogger Rybar verbreitet Putins Kriegs-Propaganda. Doch ab und zu fällt er auch mit kritischen Tönen auf. Nun liefert er einen drastischen Bericht eines Kommandeurs. FOCUS online bei Google bevorzugen Rybar, der in Wahrheit Michail Swintschuk heißt und dessen Telegram-Kanal 1,5 Millionen Follower hat, schreibt zu der Frage, wie „Ende 2026 die Lage“ im Ukraine-Krieg ist. Er zitiere einen Kommandeur, der beschreibe, wie die Versorgung einer Sturmeinheit während des Einsatzes verlaufe. Rybars Urteil: „Alles wird klar, auch ohne zusätzliche Erklärung.“ „Heute hat mir ein Soldat mit Tränen in den Augen gedankt. Er hat zum ersten Mal seit 16 Tagen etwas zu Essen bekommen. Andere liegen hier, leiden unter ihren Verletzungen, voller Verzweiflung. Sie bieten mir sogar Geld an, nur um ein bisschen Medizin oder Wasser zu bekommen. Soldaten sterben sogar an Wassermangel. Und ich fühle mich so hilflos, weil ich nichts dagegen tun kann.“ „Diese Probleme sind allgegenwärtig“ Rybar schreibt, er könne das Einsatzgebiet und die Einheit des Kommandeurs nennen. „Doch das ist egal - aus einem einfachen Grund: Diese Probleme sind allgegenwärtig.“ Vor allem fehle es den Truppen an schweren Drohnen für den Nachschub, so der Blogger. „Sie glauben mir nicht?“, schreibt Rybar weiter. „Dann fragen sie einen beliebigen Kommandeur an der Front.“ Es sei sehr wahrscheinlich, dass dessen Schilderung noch viel drastischer ausfalle. Verlust der Kampffähigkeit Schwere Drohnen seien mittlerweile unerlässlich für die Belieferung der Soldaten an der Front, so der Militärblogger. Die Ukrainer hätten davon immer noch genug im Einsatz. „Eine Angriffseinheit verliert ihre Kampffähigkeit, wenn sie für Monate ohne Essen, Munition und Medizin auskommen muss“, warnt Rybar. Vor diesem Umstand habe selbst Präsident Wladimir Putin schon vor einem Jahr gewarnt. Passiert sei trotzdem nichts. „Vielleicht erklärt das so einiges“, schließt Rybar seine Ausführungen. ANZEIGE Teilen Sie Ihre Meinung Kommentare öffnen Mehr aus dem Bereich Ausland Video zeigt US-Angriff auf Handelsschiff im Golf von Oman Samstag, 28.11.2026 | 11:39 Ukrainische Armee erhält deutsche Lynx-Schützenpanzer Samstag, 28.11.2026 | 09:04 Fünf Nato-Staaten bestellen mehr als 430 schwedische CV90 Samstag, 28.11.2026 | 09:03 Deutschland erhält Zugang zu ukrainischem Gefechtssystem Samstag, 28.11.2026 | 09:02 Ex-US-General fordert ausgemusterte F-15 für die Ukraine Samstag, 28.11.2026 | 09:01 Lada-Klasse: Russlands leise U-Boote bleiben problematisch Samstag, 28.11.2026 | 09:01 Mehr zu Ausland Folie 1 von 2 Kostenlose Onlinespiele bei FOCUS.de (Partnerangebot) Adventskalender 2026 24 Türchen und Gewinne im Wert von 33.000 Euro Spelling Hex Spelling Hex testet täglich das Sprachgefühl HelloWords Das tägliches Wortspiel: jeden Tag ein neues Rätsel Solitär Jetzt Solitär kostenlos online spielen Wortblitz Schnell denken und Wörter finden Kreuzworträtsel Täglich ein neues Kreuzworträtsel kostenlos online Mahjong Der Klassiker zum Abschalten: Kostenlos online spielen Sudoku Jetzt Sodoku online kostenlos spielen Folie 1 von 3 Focus.de - Die besten Strom- & Gastarife (Partnerangebot) Stromvergleich Stromtarife vergleichen und sparen Ökostrom Der Umwelt zuliebe - Unser Ökostromvergleich Gasvergleich Günstige Gas- und Ökogastarife vergleichen Alle Tarifvergleiche Finanzvergleiche Girokonto-Vergleich Konten mit den besten Leistungen und Konditionen Direktbank-Vergleich Die besten Onlinebanken und ihre Leistungen Festgeld-Vergleich Zinskonten mit den besten Konditionen Tagesgeld-Vergleich Beste Zinsen auf Tagesgeldkonten Depot-Vergleich Online-Broker mit den besten Leistungen ETF-Sparplan-Vergleich Banken mit idealen Leistungen für ETF-Sparpläne Kreditkarten-Vergleich Kostenlose Kreditkarten, für Reisen oder mit Versicherungen Brutto-Netto-Rechner Berechnen Sie Ihr Netto-Gehalt Folie 1 von 3 (Anzeige) Solaranlagen Angebote von regionalen Firmen Photovoltaik Angebote für Solaranlagen Solarrechner Photovoltaik-Rechner Angebotscheck Angebotsvergleich für Solaranlagen Mehr zu Solaranlagen Teilen Sie Ihre Meinung Melden Sie sich an und diskutieren Sie mit Anmelden Social FOCUS online Facebook FOCUS online X FOCUS online Instagram FOCUS online Youtube FOCUS online Whatsapp FOCUS online Tiktok Apps Kindle-App Desktop Notifications Rechner Brutto-Netto-Rechner Gehaltsvergleich Spritkostenrechner Zinsrechner Rentenrechner Vergleiche Krankenkassen-Vergleich Kreditkarten-Vergleich Girokonto-Vergleich Tagesgeld-Vergleich Festgeld-Vergleich Tarif -Vergleiche ETF-Sparplan-Vergleich Depot-Vergleich Freizeit Lotto Sudoku Kreuzworträtsel Solitär Gratis Onlinespiele Focus-Heft-AboNewsletterKontaktDatenschutzhinweis Datenschutzeinstellungen AGBImpressumTransparenzberichte Utiq verwalten Inserieren Alle Inhalte, insbesondere die Texte und Bilder von Agenturen, sind urheberrechtlich geschützt und dürfen nur im Rahmen der gewöhnlichen Nutzung des Angebots vervielfältigt, verbreitet oder sonst genutzt werden. Weitere Online-Angebote sowie Partner der BurdaForward GmbH: CINEMAFIT FOR FUNBUNTETV TodayChipThe Weather ChannelFinanzen100 © BurdaForward GmbH 2026",
+  "title": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“ - FOCUS online",
+  "url": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}
