@@ -1,0 +1,14 @@
+{
+  "name": "focus-online-rebuild",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/inter-tight": "^5.2.5",
+    "@fontsource/tinos": "^5.2.5"
+  }
+}
