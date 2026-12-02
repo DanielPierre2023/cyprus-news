@@ -1,0 +1,61 @@
+{
+  "id": "ev_cc857c8cda5fc9ab4ef526d1cb8245ad838be491e7735ca9ee3201b0a3ddbdce",
+  "subject": {
+    "kind": "website",
+    "name": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html"
+  },
+  "operation": "web_site_open",
+  "params": {
+    "height": 900,
+    "url": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+    "width": 1440
+  },
+  "result": {
+    "browser": "Chrome/158.0.8127.37",
+    "dialogs": [],
+    "facts": {
+      "forms": 0,
+      "height": 900,
+      "images": 17,
+      "lang": "de",
+      "links": 263,
+      "ready": "complete",
+      "title": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“ - FOCUS online",
+      "url": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html",
+      "width": 1425
+    },
+    "health": null,
+    "own_browser": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Russen an der Front: „Monate ohne Essen, Munition, Medizin“ - FOCUS online",
+    "url": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html"
+  },
+  "summary": "Opened https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html: \"Russen an der Front: „Monate ohne Essen, Munition, Medizin“ - FOCUS online\".",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "private_profile",
+      "message": "A fresh private browser: pages behind a login show their signed-out state."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://www.focus.de/politik/ausland/russen-an-der-front-monate-ohne-essen-munition-medizin_1f2052f0-2cbe-42c8-b01e-407a0ae8a05c.html"
+    }
+  ],
+  "links": []
+}

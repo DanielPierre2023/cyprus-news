@@ -1,0 +1,424 @@
+{
+  "id": "ev_0274fcf966ced2a450d14e2f487af271b572186255dea6a99b2f9df71ff1708b",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:59368/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 12,
+      "headings": 120,
+      "images": 126,
+      "links": 400,
+      "outline": 900
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 118,
+          "value": "#e0e0e0"
+        },
+        {
+          "count": 69,
+          "value": "#adadad"
+        },
+        {
+          "count": 64,
+          "value": "#ffffff"
+        },
+        {
+          "count": 25,
+          "value": "#ee001c"
+        },
+        {
+          "count": 16,
+          "value": "#000000"
+        },
+        {
+          "count": 15,
+          "value": "#f1efed"
+        },
+        {
+          "count": 12,
+          "value": "#c7e7e2"
+        },
+        {
+          "count": 2,
+          "value": "#1a1a1a"
+        },
+        {
+          "count": 1,
+          "value": "#156fbc"
+        },
+        {
+          "count": 1,
+          "value": "#f8f8f8"
+        },
+        {
+          "count": 1,
+          "value": "#0a111a80"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 220,
+          "value": "12px"
+        },
+        {
+          "count": 178,
+          "value": "14px"
+        },
+        {
+          "count": 92,
+          "value": "16px"
+        },
+        {
+          "count": 74,
+          "value": "11px"
+        },
+        {
+          "count": 54,
+          "value": "20px"
+        },
+        {
+          "count": 37,
+          "value": "28px"
+        },
+        {
+          "count": 29,
+          "value": "13px"
+        },
+        {
+          "count": 15,
+          "value": "7px"
+        },
+        {
+          "count": 5,
+          "value": "21px"
+        },
+        {
+          "count": 4,
+          "value": "36px"
+        },
+        {
+          "count": 2,
+          "value": "17px"
+        },
+        {
+          "count": 2,
+          "value": "18px"
+        },
+        {
+          "count": 2,
+          "value": "12.5px"
+        },
+        {
+          "count": 1,
+          "value": "5.5px"
+        },
+        {
+          "count": 1,
+          "value": "10px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 388,
+          "value": "400"
+        },
+        {
+          "count": 322,
+          "value": "700"
+        },
+        {
+          "count": 4,
+          "value": "900"
+        },
+        {
+          "count": 2,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 656,
+          "value": "\"Inter Tight\", \"Open Sans\", Helvetica, sans-serif"
+        },
+        {
+          "count": 32,
+          "value": "Arial, Helvetica, sans-serif"
+        },
+        {
+          "count": 14,
+          "value": "Arial, sans-serif"
+        },
+        {
+          "count": 6,
+          "value": "Inter, \"Open Sans\", Helvetica, sans-serif"
+        },
+        {
+          "count": 4,
+          "value": "Tinos, \"Times New Roman\", serif"
+        },
+        {
+          "count": 2,
+          "value": "\"Inter Tight\", Arial, sans-serif"
+        },
+        {
+          "count": 2,
+          "value": "\"Arial Black\", Arial, sans-serif"
+        }
+      ],
+      "max_widths": [],
+      "radii": [
+        {
+          "count": 103,
+          "value": "50%"
+        },
+        {
+          "count": 16,
+          "value": "2px"
+        },
+        {
+          "count": 14,
+          "value": "5px"
+        },
+        {
+          "count": 8,
+          "value": "1px"
+        },
+        {
+          "count": 2,
+          "value": "11px"
+        },
+        {
+          "count": 1,
+          "value": "4px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 56,
+          "value": "rgba(0, 0, 0, 0.1) 0px 8px 40px 0px"
+        },
+        {
+          "count": 7,
+          "value": "rgba(0, 0, 0, 0.1) 0px 2px 10px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 427,
+          "value": "8px"
+        },
+        {
+          "count": 283,
+          "value": "16px"
+        },
+        {
+          "count": 115,
+          "value": "4px"
+        },
+        {
+          "count": 81,
+          "value": "2px"
+        },
+        {
+          "count": 57,
+          "value": "3px"
+        },
+        {
+          "count": 53,
+          "value": "24px"
+        },
+        {
+          "count": 25,
+          "value": "12px"
+        },
+        {
+          "count": 16,
+          "value": "20px"
+        },
+        {
+          "count": 14,
+          "value": "6px"
+        },
+        {
+          "count": 11,
+          "value": "18px"
+        },
+        {
+          "count": 7,
+          "value": "7px"
+        },
+        {
+          "count": 6,
+          "value": "9px"
+        },
+        {
+          "count": 4,
+          "value": "14px"
+        },
+        {
+          "count": 4,
+          "value": "40px"
+        },
+        {
+          "count": 4,
+          "value": "1px"
+        },
+        {
+          "count": 4,
+          "value": "50px"
+        },
+        {
+          "count": 3,
+          "value": "22px"
+        },
+        {
+          "count": 3,
+          "value": "13px"
+        },
+        {
+          "count": 2,
+          "value": "11px"
+        },
+        {
+          "count": 2,
+          "value": "140px"
+        },
+        {
+          "count": 2,
+          "value": "23px"
+        },
+        {
+          "count": 2,
+          "value": "32px"
+        },
+        {
+          "count": 1,
+          "value": "231px"
+        },
+        {
+          "count": 1,
+          "value": "28px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 329,
+          "value": "#333333"
+        },
+        {
+          "count": 173,
+          "value": "#ee001c"
+        },
+        {
+          "count": 158,
+          "value": "#666666"
+        },
+        {
+          "count": 28,
+          "value": "#000000"
+        },
+        {
+          "count": 11,
+          "value": "#ffffff"
+        },
+        {
+          "count": 11,
+          "value": "#156fbc"
+        },
+        {
+          "count": 6,
+          "value": "#808080"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\user\\craftanything\\focus.de\\checks\\round-0",
+    "own_browser": false,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": true,
+        "file": "screenshot-1440.png",
+        "height": 12000,
+        "sha256": "46ad72c2b1db9e0b320e307513325f38952e10cb0132435458a502d90c52c535",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": true,
+        "file": "screenshot-768.png",
+        "height": 12000,
+        "sha256": "c0b4f27bf1dab97b0cd18679e7e85f6abf89312464cad3546a447c83129c6d5d",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": true,
+        "file": "screenshot-390.png",
+        "height": 12000,
+        "sha256": "7012ceabfa0aab6e3dd83c3fabdcd6ae7d590657522f4dc11df3fd97b3df1f96",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "FOCUS online - Aktuelle Nachrichten",
+    "url": "http://127.0.0.1:59368/"
+  },
+  "summary": "Captured http://127.0.0.1:59368/: 3 screenshot(s), 900 outline items, 120 headings, 126 images, 400 links, 12 forms → C:\\Users\\user\\craftanything\\focus.de\\checks\\round-0.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:59368/"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\user\\craftanything\\focus.de\\checks\\round-0"
+    }
+  ],
+  "links": []
+}

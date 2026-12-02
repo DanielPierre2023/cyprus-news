@@ -1,0 +1,32 @@
+{
+  "version": 6,
+  "name": "focus.de",
+  "request": "recreati acest site cu toate featurile si functionalitatile pe care le are.",
+  "target": {
+    "kind": "website",
+    "url": "https://focus.de"
+  },
+  "stack": "Builder's choice",
+  "status": "building",
+  "note": "The builder checked its work: about 91% like the original, 4 of 4 claims hold.",
+  "created_ms": 1795870330655,
+  "updated_ms": 1795875139996,
+  "checks": [],
+  "agent_session": null,
+  "agent_session_by": "claude-code",
+  "capture_deep": false,
+  "allowed_actions": [
+    "bash:which",
+    "tool:web_site_open",
+    "tool:web_page_states_capture",
+    "bash:node",
+    "bash:npm"
+  ],
+  "last_reply": "",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false,
+  "builder": "Claude Code",
+  "approvals": {
+    "delete_outside": "allow"
+  }
+}

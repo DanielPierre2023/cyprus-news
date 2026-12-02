@@ -1,0 +1,10 @@
+{
+  "id": "1795875168923-19012-21",
+  "kind": "approval",
+  "title": "Run a command: `rm -rf .tools && ls -A && npm run build 2>&1 | tail -1`",
+  "detail": "{\n  \"command\": \"rm -rf .tools && ls -A && npm run build 2>&1 | tail -1\",\n  \"description\": \"Remove my temporary folder and rebuild\"\n}",
+  "choices": [],
+  "allow_text": false,
+  "action": "bash:rm",
+  "created_ms": 1795875168923
+}

@@ -1,0 +1,47 @@
+{
+  "revision": 2,
+  "brief": {
+    "question": "How does the focus.de front page look and behave at desktop, tablet and phone widths, so it can be rebuilt as a static website?",
+    "purpose": "User asked (Romanian) to recreate the site with all its features and functionality.",
+    "targets": [
+      "https://www.focus.de/"
+    ],
+    "constraints": [
+      "Clean room: only what a visitor sees; no page HTML, CSS or scripts",
+      "No original logos, photos, brand names or long text unless the person confirms rights",
+      "Static output in app/dist"
+    ],
+    "done_when": "Build succeeds, rebuild_check differences are fixed or explained, and what stays unknown is listed."
+  },
+  "plan": [
+    {
+      "title": "Studiez cum arată și cum se comportă site-ul original",
+      "status": "doing",
+      "why": "Prima pagină, articol, secțiune, meniu și subsol"
+    },
+    {
+      "title": "Pregătesc imaginile, textele și fonturile",
+      "status": "todo"
+    },
+    {
+      "title": "Construiesc prima pagină pentru calculator, tabletă și telefon",
+      "status": "todo"
+    },
+    {
+      "title": "Adaug meniurile, caruselele, fereastra de confidențialitate și funcțiile imitate",
+      "status": "todo"
+    },
+    {
+      "title": "Construiesc paginile de articol și de secțiune",
+      "status": "todo"
+    },
+    {
+      "title": "Compar cu originalul și corectez diferențele",
+      "status": "todo"
+    }
+  ],
+  "hypotheses": [],
+  "findings": [],
+  "handoff": null,
+  "updated": "2026-11-28T13:15:15Z"
+}

@@ -1,0 +1,324 @@
+{
+  "id": "ev_11be7b5a26c3585e9490674048c22ef5a14890b4689b7d1c0642fafbf9ba2d1f",
+  "subject": {
+    "kind": "website",
+    "name": "https://www.focus.de/politik/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 120,
+      "images": 159,
+      "links": 400,
+      "outline": 808
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 38,
+          "value": "#1a1a1a"
+        },
+        {
+          "count": 28,
+          "value": "#adadad"
+        },
+        {
+          "count": 8,
+          "value": "#ee001c"
+        },
+        {
+          "count": 5,
+          "value": "#c7e7e2"
+        },
+        {
+          "count": 4,
+          "value": "#ffffff"
+        },
+        {
+          "count": 3,
+          "value": "#f8f8f8"
+        },
+        {
+          "count": 3,
+          "value": "#e4e2e3"
+        },
+        {
+          "count": 2,
+          "value": "#f1f1f1"
+        },
+        {
+          "count": 1,
+          "value": "#156fbc"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 222,
+          "value": "12px"
+        },
+        {
+          "count": 105,
+          "value": "14px"
+        },
+        {
+          "count": 75,
+          "value": "16px"
+        },
+        {
+          "count": 66,
+          "value": "10px"
+        },
+        {
+          "count": 43,
+          "value": "20px"
+        },
+        {
+          "count": 29,
+          "value": "28px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 375,
+          "value": "400"
+        },
+        {
+          "count": 160,
+          "value": "700"
+        },
+        {
+          "count": 3,
+          "value": "900"
+        },
+        {
+          "count": 2,
+          "value": "600"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 540,
+          "value": "\"Inter Tight\", \"Open Sans\", Helvetica, sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 26,
+          "value": "454px"
+        },
+        {
+          "count": 5,
+          "value": "300px"
+        },
+        {
+          "count": 5,
+          "value": "434px"
+        },
+        {
+          "count": 5,
+          "value": "271.328px"
+        }
+      ],
+      "radii": [
+        {
+          "count": 39,
+          "value": "50%"
+        },
+        {
+          "count": 27,
+          "value": "240px"
+        },
+        {
+          "count": 27,
+          "value": "50px"
+        },
+        {
+          "count": 11,
+          "value": "100px"
+        },
+        {
+          "count": 1,
+          "value": "4px"
+        }
+      ],
+      "shadows": [
+        {
+          "count": 44,
+          "value": "rgba(0, 0, 0, 0.1) 0px 8px 40px 0px"
+        }
+      ],
+      "spacing": [
+        {
+          "count": 300,
+          "value": "8px"
+        },
+        {
+          "count": 194,
+          "value": "16px"
+        },
+        {
+          "count": 145,
+          "value": "4px"
+        },
+        {
+          "count": 54,
+          "value": "10px"
+        },
+        {
+          "count": 40,
+          "value": "20px"
+        },
+        {
+          "count": 33,
+          "value": "2px"
+        },
+        {
+          "count": 31,
+          "value": "24px"
+        },
+        {
+          "count": 21,
+          "value": "32px"
+        },
+        {
+          "count": 14,
+          "value": "12px"
+        },
+        {
+          "count": 3,
+          "value": "-10px"
+        },
+        {
+          "count": 2,
+          "value": "64px"
+        },
+        {
+          "count": 2,
+          "value": "7px"
+        },
+        {
+          "count": 2,
+          "value": "12.8px"
+        },
+        {
+          "count": 1,
+          "value": "60px"
+        },
+        {
+          "count": 1,
+          "value": "43.2656px"
+        },
+        {
+          "count": 1,
+          "value": "54.8125px"
+        },
+        {
+          "count": 1,
+          "value": "38.0469px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 256,
+          "value": "#333333"
+        },
+        {
+          "count": 163,
+          "value": "#666666"
+        },
+        {
+          "count": 102,
+          "value": "#ee001c"
+        },
+        {
+          "count": 15,
+          "value": "#156fbc"
+        },
+        {
+          "count": 2,
+          "value": "#808080"
+        },
+        {
+          "count": 2,
+          "value": "#ffffff"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "C:\\Users\\user\\craftanything\\focus.de\\app\\.tools\\section",
+    "own_browser": false,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": true,
+        "file": "screenshot-1440.png",
+        "height": 12000,
+        "sha256": "fc9bf733ab58680288cb606a60c26eca0ae10f5d416f723c7cbfa89ee5f8003b",
+        "width": 1440
+      },
+      {
+        "css_width": 390,
+        "cut": true,
+        "file": "screenshot-390.png",
+        "height": 12000,
+        "sha256": "ebe6cb9c1cb7784c331229717b07163eff24b58cc3090a5a4dc2aa50a0c639fa",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Politik News - Aktuelles aus dem In- und Ausland",
+    "url": "https://www.focus.de/politik/"
+  },
+  "summary": "Captured https://www.focus.de/politik/: 2 screenshot(s), 808 outline items, 120 headings, 159 images, 400 links, 0 forms → C:\\Users\\user\\craftanything\\focus.de\\app\\.tools\\section.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://www.focus.de/politik/"
+    },
+    {
+      "kind": "path",
+      "value": "C:\\Users\\user\\craftanything\\focus.de\\app\\.tools\\section"
+    }
+  ],
+  "links": []
+}
